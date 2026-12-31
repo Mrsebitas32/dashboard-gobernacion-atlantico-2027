@@ -123629,10 +123629,10 @@
   },
   "sentinel_alerts": {
     "version": "sentinel-1.0",
-    "generated_at": "2026-12-31T18:52:53.770Z",
+    "generated_at": "2026-12-31T19:16:17.697Z",
     "cutoff_date": "2026-12-26",
-    "alert_count": 12,
-    "critical_count": 5,
+    "alert_count": 13,
+    "critical_count": 6,
     "high_count": 7,
     "alerts": [
       {
@@ -123648,6 +123648,20 @@
         "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=political_and_issue_ads&country=CO&view_all_page_id=339644945901881&search_type=page",
         "targetTab": "insights",
         "chartCode": "I-06"
+      },
+      {
+        "id": "sentiment-toxic-tiktok::7694733636020555026",
+        "category": "rival",
+        "severity": "critical",
+        "badge": "Sentiment™ · Rechazo propio",
+        "title": "Isabella Pulgar: 59,1% de crítica en comentarios (tiktok)",
+        "summary": "2026-10-09 · 22 comentarios auditados (27,3% apoyo vs. 59,1% crítica).",
+        "action": "Revisar de inmediato los reclamos del post y preparar respuesta empática o video aclaratorio.",
+        "date": "2026-10-09",
+        "brand": "Isabella Pulgar",
+        "url": "https://www.tiktok.com/@isabellapulgar/video/7694733636020555026",
+        "targetTab": "insights",
+        "chartCode": "I-08"
       },
       {
         "id": "radar-risk-2026-10-08-Revista Semana-Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que busc",
@@ -123780,8 +123794,8 @@
         "category": "rival",
         "severity": "high",
         "badge": "Sentiment™ · Viralidad tóxica",
-        "title": "Alfredo Varela: 58,3% de crítica en comentarios (tiktok)",
-        "summary": "2026-11-26 · 24 comentarios auditados (29,2% apoyo vs. 58,3% crítica).",
+        "title": "Alfredo Varela: 54,2% de crítica en comentarios (tiktok)",
+        "summary": "2026-11-26 · 24 comentarios auditados (29,2% apoyo vs. 54,2% crítica).",
         "action": "Oportunidad: la audiencia está rechazando este ángulo de Alfredo Varela; capitalizar con propuesta opuesta.",
         "date": "2026-11-26",
         "brand": "Alfredo Varela",
@@ -123790,16 +123804,16 @@
         "chartCode": "I-08"
       },
       {
-        "id": "sentiment-toxic-instagram::18099977696418000",
+        "id": "sentiment-toxic-facebook::2085971974979562_1371420094793487",
         "category": "rival",
         "severity": "high",
         "badge": "Sentiment™ · Viralidad tóxica",
-        "title": "Iván Vargas: 61,5% de crítica en comentarios (instagram)",
-        "summary": "2026-10-15 · 13 comentarios auditados (30,8% apoyo vs. 61,5% crítica).",
-        "action": "Oportunidad: la audiencia está rechazando este ángulo de Iván Vargas; capitalizar con propuesta opuesta.",
-        "date": "2026-10-15",
-        "brand": "Iván Vargas",
-        "url": "https://www.instagram.com/reel/Deht4yjR2j6/",
+        "title": "Alfredo Varela: 48,6% de crítica en comentarios (facebook)",
+        "summary": "2026-04-11 · 35 comentarios auditados (5,7% apoyo vs. 48,6% crítica).",
+        "action": "Oportunidad: la audiencia está rechazando este ángulo de Alfredo Varela; capitalizar con propuesta opuesta.",
+        "date": "2026-04-11",
+        "brand": "Alfredo Varela",
+        "url": "https://www.facebook.com/reel/26800552582896445/",
         "targetTab": "insights",
         "chartCode": "I-08"
       }
@@ -123822,7 +123836,7 @@
       ]
     },
     "voice_script_45s": "Hola Isabella, este es tu reporte rápido de PolitikAds al corte del 2026-12-26. En los últimos noventa días vas en el puesto número 3, con el 13,9 por ciento de la conversación, detrás de Pedro Lemus que lidera con el 56,4 por ciento. En pauta política de Meta lideras con 2,0 millones de pesos en 17 anuncios. En prensa regional tenemos 3 menciones de riesgo alto sobre tu nombre; vale la pena revisar vocería preventiva hoy. Mi jugada recomendada para mañana: Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable. Tienes el detalle y los enlaces listos en tu tablero de PolitikAds.",
-    "wa_message": "🚨 *POLITIKADS SENTINEL™ · GOBERNACIÓN DEL ATLÁNTICO*\n_Corte cerrado: 2026-12-26 · Ventana 90d (155,4 mil int.)_\n\n🎯 *Isabella Pulgar:* Puesto *#3* (13,9% de cuota, a 42,5 pp de Pedro Lemus).\n💰 *Pauta Meta (I-06):* Isabella Pulgar lidera con *$1,99 M COP* (17 anuncios).\n📰 *Prensa 360° (I-07):* 128 menciones · líder: *Isabella Pulgar* (36.7%) · ⚠️ 3 riesgo alto.\n\n🔔 *Top alertas activas (12):*\n   🔴 Riesgo propio: 1 anuncio(s) de Isabella Pulgar sin descargo electoral\n   🔴 Isabella Pulgar: Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que buscará ser gobernadora del Atlántico\n   🔴 Isabella Pulgar: \"La apoyaré en este proyecto\": Eduardo Pulgar confirma que su hija, Isabella Pulgar, aspirará a la Gobernación del Atlántico\n\n⚡ *Jugadas de la semana:*\n   1. Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable.\n   2. Auditar «Anuncios activos» de Jacqueline Rojas (10 señales Shield™ con $0 política declarada).\n\n🔗 Tablero en vivo: https://atlantico.politikads.com\n_PolitikAds · Inteligencia Electoral Digital_"
+    "wa_message": "🚨 *POLITIKADS SENTINEL™ · GOBERNACIÓN DEL ATLÁNTICO*\n_Corte cerrado: 2026-12-26 · Ventana 90d (155,4 mil int.)_\n\n🎯 *Isabella Pulgar:* Puesto *#3* (13,9% de cuota, a 42,5 pp de Pedro Lemus).\n💰 *Pauta Meta (I-06):* Isabella Pulgar lidera con *$1,99 M COP* (17 anuncios).\n📰 *Prensa 360° (I-07):* 128 menciones · líder: *Isabella Pulgar* (36.7%) · ⚠️ 3 riesgo alto.\n\n🔔 *Top alertas activas (13):*\n   🔴 Riesgo propio: 1 anuncio(s) de Isabella Pulgar sin descargo electoral\n   🔴 Isabella Pulgar: 59,1% de crítica en comentarios (tiktok)\n   🔴 Isabella Pulgar: Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que buscará ser gobernadora del Atlántico\n\n⚡ *Jugadas de la semana:*\n   1. Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable.\n   2. Auditar «Anuncios activos» de Jacqueline Rojas (10 señales Shield™ con $0 política declarada).\n\n🔗 Tablero en vivo: https://atlantico.politikads.com\n_PolitikAds · Inteligencia Electoral Digital_"
   },
   "first_party_insights": {
     "version": "vault-1.0",
@@ -123862,190 +123876,196 @@
   },
   "comment_sentiment": {
     "version": "sentiment-1.0",
-    "generated_at": "2026-12-31T18:50:21.315Z",
+    "generated_at": "2026-12-31T19:09:48.753Z",
     "classified_by": "PolitikAds Sentiment™ AI",
-    "posts_analyzed": 12,
-    "total_comments_analyzed": 194,
+    "posts_analyzed": 29,
+    "total_comments_analyzed": 570,
     "platforms_covered": [
-      "instagram",
       "tiktok",
-      "facebook"
+      "facebook",
+      "instagram"
     ],
-    "apoyo_pct": 52.6,
+    "apoyo_pct": 37.5,
     "critica_pct": 16,
-    "demanda_pct": 4.6,
-    "neutro_pct": 26.8,
-    "net_sentiment": 36.6,
-    "toxic_comments_count": 4,
-    "toxic_posts_count": 2,
-    "ai_summary": "El sentimiento general hacia Isabella Pulgar es mayoritariamente de apoyo y respaldo, con numerosos comentarios que expresan ánimo y expectativas positivas para su candidatura. Sin embargo, persisten críticas sarcásticas sobre promesas incumplidas en infraestructura vial y demandas específicas por servicios públicos como el agua, además de un rechazo tóxico hacia la gestión actual que su campaña busca capitalizar.",
+    "demanda_pct": 9.1,
+    "neutro_pct": 37.4,
+    "net_sentiment": 21.5,
+    "toxic_comments_count": 12,
+    "toxic_posts_count": 5,
+    "ai_summary": "Sobre 570 comentarios reales en 29 posts (TIKTOK, FACEBOOK, INSTAGRAM), el ecosistema cierra con 37,5% de apoyo, 9,1% de demanda y 16% de crítica, liderados por reclamos en «Corrupción y transparencia» y «Gestión y territorio». Mejor clima neto: Pedro Lemus (+62,6 pts); mayor rechazo: Alfredo Varela (-10,4 pts · 5 post(s) con viralidad tóxica en total).",
     "by_brand": [
       {
         "brand": "Alfredo Varela",
         "short": "Alfredo Varela",
-        "posts_analyzed": 2,
-        "comments_analyzed": 49,
-        "apoyo": 13,
-        "critica": 14,
-        "demanda": 0,
-        "neutro": 22,
-        "apoyo_pct": 26.5,
-        "critica_pct": 28.6,
-        "demanda_pct": 0,
-        "neutro_pct": 44.9,
-        "net_sentiment": -2.1,
-        "top_demand": null,
-        "toxic_comments": 0,
-        "toxic_posts": 1
+        "posts_analyzed": 5,
+        "comments_analyzed": 154,
+        "apoyo": 41,
+        "critica": 57,
+        "demanda": 20,
+        "neutro": 36,
+        "apoyo_pct": 26.6,
+        "critica_pct": 37,
+        "demanda_pct": 13,
+        "neutro_pct": 23.4,
+        "net_sentiment": -10.4,
+        "top_demand": "Gestión y territorio",
+        "toxic_comments": 4,
+        "toxic_posts": 3
       },
       {
         "brand": "Jacqueline Rojas",
         "short": "Jacqueline Rojas",
-        "posts_analyzed": 2,
-        "comments_analyzed": 39,
-        "apoyo": 28,
-        "critica": 4,
-        "demanda": 4,
-        "neutro": 3,
-        "apoyo_pct": 71.8,
-        "critica_pct": 10.3,
-        "demanda_pct": 10.3,
-        "neutro_pct": 7.7,
-        "net_sentiment": 61.5,
+        "posts_analyzed": 5,
+        "comments_analyzed": 117,
+        "apoyo": 22,
+        "critica": 3,
+        "demanda": 29,
+        "neutro": 63,
+        "apoyo_pct": 18.8,
+        "critica_pct": 2.6,
+        "demanda_pct": 24.8,
+        "neutro_pct": 53.8,
+        "net_sentiment": 16.2,
         "top_demand": "Corrupción y transparencia",
         "toxic_comments": 0,
         "toxic_posts": 0
       },
       {
-        "brand": "Pedro Lemus",
-        "short": "Pedro Lemus",
-        "posts_analyzed": 2,
-        "comments_analyzed": 37,
-        "apoyo": 14,
-        "critica": 0,
-        "demanda": 2,
-        "neutro": 21,
-        "apoyo_pct": 37.8,
-        "critica_pct": 0,
-        "demanda_pct": 5.4,
-        "neutro_pct": 56.8,
-        "net_sentiment": 37.8,
-        "top_demand": "Salud y educación",
-        "toxic_comments": 0,
-        "toxic_posts": 0
+        "brand": "José Antonio Segebre",
+        "short": "J. A. Segebre",
+        "posts_analyzed": 5,
+        "comments_analyzed": 102,
+        "apoyo": 41,
+        "critica": 13,
+        "demanda": 0,
+        "neutro": 48,
+        "apoyo_pct": 40.2,
+        "critica_pct": 12.7,
+        "demanda_pct": 0,
+        "neutro_pct": 47.1,
+        "net_sentiment": 27.5,
+        "top_demand": "Corrupción y transparencia",
+        "toxic_comments": 2,
+        "toxic_posts": 1
       },
       {
-        "brand": "Isabella Pulgar Mota",
-        "short": "Isabella Pulgar",
-        "posts_analyzed": 2,
-        "comments_analyzed": 34,
-        "apoyo": 23,
-        "critica": 5,
-        "demanda": 3,
-        "neutro": 3,
-        "apoyo_pct": 67.6,
-        "critica_pct": 14.7,
-        "demanda_pct": 8.8,
-        "neutro_pct": 8.8,
-        "net_sentiment": 52.9,
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "posts_analyzed": 5,
+        "comments_analyzed": 91,
+        "apoyo": 58,
+        "critica": 1,
+        "demanda": 0,
+        "neutro": 32,
+        "apoyo_pct": 63.7,
+        "critica_pct": 1.1,
+        "demanda_pct": 0,
+        "neutro_pct": 35.2,
+        "net_sentiment": 62.6,
         "top_demand": "Vías e infraestructura",
         "toxic_comments": 1,
         "toxic_posts": 0
       },
       {
-        "brand": "Iván Vargas",
-        "short": "Iván Vargas",
-        "posts_analyzed": 2,
-        "comments_analyzed": 19,
-        "apoyo": 10,
-        "critica": 8,
-        "demanda": 0,
-        "neutro": 1,
-        "apoyo_pct": 52.6,
-        "critica_pct": 42.1,
-        "demanda_pct": 0,
-        "neutro_pct": 5.3,
-        "net_sentiment": 10.5,
-        "top_demand": null,
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "posts_analyzed": 4,
+        "comments_analyzed": 65,
+        "apoyo": 38,
+        "critica": 16,
+        "demanda": 3,
+        "neutro": 8,
+        "apoyo_pct": 58.5,
+        "critica_pct": 24.6,
+        "demanda_pct": 4.6,
+        "neutro_pct": 12.3,
+        "net_sentiment": 33.9,
+        "top_demand": "Corrupción y transparencia",
         "toxic_comments": 3,
         "toxic_posts": 1
       },
       {
-        "brand": "José Antonio Segebre",
-        "short": "J. A. Segebre",
-        "posts_analyzed": 2,
-        "comments_analyzed": 16,
+        "brand": "Iván Vargas",
+        "short": "Iván Vargas",
+        "posts_analyzed": 5,
+        "comments_analyzed": 41,
         "apoyo": 14,
-        "critica": 0,
+        "critica": 1,
         "demanda": 0,
-        "neutro": 2,
-        "apoyo_pct": 87.5,
-        "critica_pct": 0,
+        "neutro": 26,
+        "apoyo_pct": 34.1,
+        "critica_pct": 2.4,
         "demanda_pct": 0,
-        "neutro_pct": 12.5,
-        "net_sentiment": 87.5,
-        "top_demand": null,
-        "toxic_comments": 0,
+        "neutro_pct": 63.4,
+        "net_sentiment": 31.7,
+        "top_demand": "Empleo y economía",
+        "toxic_comments": 2,
         "toxic_posts": 0
       }
     ],
     "top_demands": [
       {
         "topic": "Corrupción y transparencia",
-        "count": 17,
-        "pct": 65.4,
-        "sample_quote": "Pero si saca ese decreto entonces que asegura los demás cargos públicos por mérito? ¿entonces para que seguir con esos concursos? Ya digan de una vez como son las cosas p"
-      },
-      {
-        "topic": "Vías e infraestructura",
-        "count": 4,
-        "pct": 15.4,
-        "sample_quote": "No se olvide de la gran vía ajjajajaja que la entregaban en diciembre ya quedó pa marzo ajajjaja esa politica rancia ."
+        "count": 40,
+        "pct": 38.1,
+        "sample_quote": "Ojalá porque en Barranquilla estamos como acostumbrados al show, somos un poco \"showceros\", y a la regaladera. Tenemos muchos problemas serios como para estar montando ge"
       },
       {
         "topic": "Gestión y territorio",
-        "count": 3,
-        "pct": 11.5,
-        "sample_quote": "Este señor es un irresponsable e incapaz!!!! Tiene el Atlántico sometido al abandono."
+        "count": 22,
+        "pct": 21,
+        "sample_quote": "Doctor alfredo Dios lo bendiga grandemente .las hacedoras y la presidenta damaris prtega de campeche lo estamos solicitando y compartir con usted nuestro proyecto."
       },
       {
-        "topic": "Servicios públicos y tarifas",
-        "count": 1,
-        "pct": 3.8,
-        "sample_quote": "Luruaco , sin agua 💧"
+        "topic": "Empleo y economía",
+        "count": 16,
+        "pct": 15.2,
+        "sample_quote": "Iván Vargas, próximo Gobernador del Atlántico, del pueblo para el pueblo. Tomando su cafécito antes que suba el IVA de la Patria Milagro."
+      },
+      {
+        "topic": "Vías e infraestructura",
+        "count": 11,
+        "pct": 10.5,
+        "sample_quote": "No se olvide de la gran vía ajjajajaja que la entregaban en diciembre ya quedó pa marzo ajajjaja esa politica rancia ."
       },
       {
         "topic": "Salud y educación",
-        "count": 1,
-        "pct": 3.8,
-        "sample_quote": "Sele puede operar los ojos solo prejunto"
+        "count": 8,
+        "pct": 7.6,
+        "sample_quote": "A mí hija el Sena le negó el derecho de certificarse y perdió todo el tiempo que estudió con tanto sacrificio 🥹😭 Somos unas familia de escasos recursos y no es justo"
+      },
+      {
+        "topic": "Seguridad y orden público",
+        "count": 6,
+        "pct": 5.7,
+        "sample_quote": "En seguridad falta mano dura de los jueces por según duran 3 meses porque no presentan un peligro para la sociedad y por eso entran hasta riéndose cuando los cogen presos"
       }
     ],
     "analyzed_posts": [
       {
-        "uid": "instagram::18099977696418000",
-        "brand": "Iván Vargas",
-        "short": "Iván Vargas",
-        "platform": "instagram",
-        "date": "2026-10-15",
-        "permalink": "https://www.instagram.com/reel/Deht4yjR2j6/",
-        "caption": "El pueblo se hizo sentir este 14 de Octubre en las calles, el mensaje fue claro, aquí estamos más fuertes y no vamos a dejar que ningún gobi",
-        "reported_comments": 44,
-        "comments_analyzed": 13,
-        "apoyo_pct": 30.8,
-        "critica_pct": 61.5,
+        "uid": "tiktok::7694733636020555026",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "tiktok",
+        "date": "2026-10-09",
+        "permalink": "https://www.tiktok.com/@isabellapulgar/video/7694733636020555026",
+        "caption": "¡Comenzó la hora de los #Valientes!",
+        "reported_comments": 28,
+        "comments_analyzed": 22,
+        "apoyo_pct": 27.3,
+        "critica_pct": 59.1,
         "demanda_pct": 0,
-        "neutro_pct": 7.7,
-        "net_sentiment": -30.7,
+        "neutro_pct": 13.6,
+        "net_sentiment": -31.8,
         "is_toxic_viral": true,
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "A la gobernación llegarás en transmetro de vaina"
+            "text": "y que? en el Atlántico mo hay gente que sea honrada? Los mismos corruptos de siempre."
           },
           {
             "sentiment": "apoyo",
-            "text": "SEÑOR , QUE BIEN USTED ES UN HOMBRE DIGNO QUE AFIRMA LA VERDAD Y SIN MIEDO COMO UN BUEN PATRIOTA"
+            "text": "ella a demostrado que a pesar de su papá ser como es, ella es totalmente diferente"
           }
         ]
       },
@@ -124060,10 +124080,10 @@
         "reported_comments": 43,
         "comments_analyzed": 24,
         "apoyo_pct": 29.2,
-        "critica_pct": 58.3,
+        "critica_pct": 54.2,
         "demanda_pct": 0,
-        "neutro_pct": 12.5,
-        "net_sentiment": -29.1,
+        "neutro_pct": 16.7,
+        "net_sentiment": -25,
         "is_toxic_viral": true,
         "sample_quotes": [
           {
@@ -124073,6 +124093,126 @@
           {
             "sentiment": "apoyo",
             "text": "Mil bendiciones mi futuro gobernador"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::2085971974979562_1371420094793487",
+        "brand": "Alfredo Varela",
+        "short": "Alfredo Varela",
+        "platform": "facebook",
+        "date": "2026-04-11",
+        "permalink": "https://www.facebook.com/reel/26800552582896445/",
+        "caption": "Un Departamento con todo el potencial, pero con retos que no se pueden ignorar. Seguridad, agua y ejecución de obras siguen siendo tareas p…",
+        "reported_comments": 789,
+        "comments_analyzed": 35,
+        "apoyo_pct": 5.7,
+        "critica_pct": 48.6,
+        "demanda_pct": 37.1,
+        "neutro_pct": 8.6,
+        "net_sentiment": -42.9,
+        "is_toxic_viral": true,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Quieren q voten por el para seguir en las mismas mentiras"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Mejor calidad de vida para todo el Atlántico"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Ese es el Man q necesitamos en el Atlántico"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::2085971974979562_1427363665865796",
+        "brand": "Alfredo Varela",
+        "short": "Alfredo Varela",
+        "platform": "facebook",
+        "date": "2026-06-19",
+        "permalink": "https://www.facebook.com/reel/850850011080699/",
+        "caption": "",
+        "reported_comments": 561,
+        "comments_analyzed": 35,
+        "apoyo_pct": 37.1,
+        "critica_pct": 48.6,
+        "demanda_pct": 8.6,
+        "neutro_pct": 5.7,
+        "net_sentiment": -11.5,
+        "is_toxic_viral": true,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Nojoda tu otro vez"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Coméntame algún proyecto que hayas impulsado tú y que haya sido beneficioso para el departamento."
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Eres el mejor,hombre correcto 💪"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::192916524094274_961215153328808",
+        "brand": "José Antonio Segebre",
+        "short": "J. A. Segebre",
+        "platform": "facebook",
+        "date": "2026-05-22",
+        "permalink": "https://www.facebook.com/reel/1676181480291100/",
+        "caption": "Hoy somos más los que creemos en una forma distinta de hacer política: con ideas, respeto y convicción. 🙌🏼 Gracias a cada amigo, voluntar…",
+        "reported_comments": 33,
+        "comments_analyzed": 25,
+        "apoyo_pct": 12,
+        "critica_pct": 44,
+        "demanda_pct": 0,
+        "neutro_pct": 44,
+        "net_sentiment": -32,
+        "is_toxic_viral": true,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Fajardo es un caballero...Habla con tranquilidad, sin ofender a nadie..."
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Para mí es un orgullo ver personas tan valiosas en su esencia y a pesar de la desventaja que hemos tenido en esta campaña presidencial, seguimos fiel a nuestros principios de trans"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::2085971974979562_1315228637079300",
+        "brand": "Alfredo Varela",
+        "short": "Alfredo Varela",
+        "platform": "facebook",
+        "date": "2026-01-30",
+        "permalink": "https://www.facebook.com/reel/1414946620286209/",
+        "caption": "Las tradiciones también son oportunidades. Hoy, acompañar a las hacedoras de Sibarco es seguir apostándole a su trabajo, a su dignidad y a l",
+        "reported_comments": 172,
+        "comments_analyzed": 35,
+        "apoyo_pct": 54.3,
+        "critica_pct": 28.6,
+        "demanda_pct": 11.4,
+        "neutro_pct": 5.7,
+        "net_sentiment": 25.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Empezó la besadera, la abrazadera y la hipocresía por intereses electorales. Qué vaina tesa, cuadro."
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Alfredo cuando vienes a Malambo a traernos la bendición de arroz Diana"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Uno ve éstos videos y dice , Alfredo está haciendo política, pero esto de recorrer este dpto lo hace en política y sin política todo el año. Gran ser humano y su esposa"
           }
         ]
       },
@@ -124087,15 +124227,15 @@
         "reported_comments": 330,
         "comments_analyzed": 11,
         "apoyo_pct": 45.5,
-        "critica_pct": 36.4,
+        "critica_pct": 18.2,
         "demanda_pct": 18.2,
-        "neutro_pct": 0,
-        "net_sentiment": 9.1,
+        "neutro_pct": 18.2,
+        "net_sentiment": 27.3,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Este señor es un irresponsable e incapaz!!!! Tiene el Atlántico sometido al abandono."
+            "text": "Pero en octubre van a entregar la gran vía 😂"
           },
           {
             "sentiment": "demanda",
@@ -124108,33 +124248,83 @@
         ]
       },
       {
-        "uid": "tiktok::7701524967594167558",
-        "brand": "Jacqueline Rojas",
-        "short": "Jacqueline Rojas",
-        "platform": "tiktok",
-        "date": "2026-10-27",
-        "permalink": "https://www.tiktok.com/@jaquerojassolano/video/7701524967594167558",
-        "caption": "¿Méritocracia o dedocracia para elegir los directores Regionales del SENA? 🏛️ Dirigirlo exige conocer la entidad y el territorio. Si los co",
-        "reported_comments": 125,
-        "comments_analyzed": 25,
-        "apoyo_pct": 64,
-        "critica_pct": 16,
-        "demanda_pct": 16,
-        "neutro_pct": 4,
-        "net_sentiment": 48,
+        "uid": "instagram::18099977696418000",
+        "brand": "Iván Vargas",
+        "short": "Iván Vargas",
+        "platform": "instagram",
+        "date": "2026-10-15",
+        "permalink": "https://www.instagram.com/reel/Deht4yjR2j6/",
+        "caption": "El pueblo se hizo sentir este 14 de Octubre en las calles, el mensaje fue claro, aquí estamos más fuertes y no vamos a dejar que ningún gobi",
+        "reported_comments": 44,
+        "comments_analyzed": 13,
+        "apoyo_pct": 0,
+        "critica_pct": 7.7,
+        "demanda_pct": 0,
+        "neutro_pct": 92.3,
+        "net_sentiment": -7.7,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "El Sena! todos son amigos de los amigos!"
-          },
+            "text": "Pa joderte loco incoherente"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::192916524094274_947858544664469",
+        "brand": "José Antonio Segebre",
+        "short": "J. A. Segebre",
+        "platform": "facebook",
+        "date": "2026-05-06",
+        "permalink": "https://www.facebook.com/reel/1539309741088887/",
+        "caption": "La democracia se fortalece cuando elegimos por convicción y no por presión. 🗳️🇨🇴 Hoy Colombia tiene más voces, más ideas y más opciones.…",
+        "reported_comments": 35,
+        "comments_analyzed": 26,
+        "apoyo_pct": 57.7,
+        "critica_pct": 7.7,
+        "demanda_pct": 0,
+        "neutro_pct": 34.6,
+        "net_sentiment": 50,
+        "is_toxic_viral": false,
+        "sample_quotes": [
           {
-            "sentiment": "demanda",
-            "text": "yo participe en un proceso para docente por mérito y aunque ocupe el primer puesto en algunas pruebas no pude vincularme por qué entraba el amigo de ..."
+            "sentiment": "critica",
+            "text": "Es un impresentable hay que hacer una colecta para comprarle ropa y correa."
           },
           {
             "sentiment": "apoyo",
-            "text": "eliminar la meritocracia es lo peor, si los eligen por dedocracia llegará cualquier persona y seguramente no tan calificada y cualificada a la altura del cargo"
+            "text": "Vamos con Sergio Fajardo"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7647948972555898119",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "tiktok",
+        "date": "2026-06-05",
+        "permalink": "https://www.tiktok.com/@jaquerojassolano/video/7647948972555898119",
+        "caption": "Estoy buscando gente👀 #fyp #atlantico #estudiantes #convocatoria",
+        "reported_comments": 196,
+        "comments_analyzed": 31,
+        "apoyo_pct": 16.1,
+        "critica_pct": 6.5,
+        "demanda_pct": 67.7,
+        "neutro_pct": 9.7,
+        "net_sentiment": 9.6,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "eso es mentira uno nunca queda ella un día me regaló el número de teléfono cuando nos certificaron como técnico para el tecnólogo y nunca contesto ese teléfono como para no pasar p"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "como hago para saber que carreras ahí ?"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Practicante en procesó Del Sena COORDINACION DE PROCESOS LOGÍSTICOS, agradecido Con Dios Y con el Sena por la oportunidad de poder estudiar!!💕"
           }
         ]
       },
@@ -124170,6 +124360,64 @@
         ]
       },
       {
+        "uid": "tiktok::7701524967594167558",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "tiktok",
+        "date": "2026-10-27",
+        "permalink": "https://www.tiktok.com/@jaquerojassolano/video/7701524967594167558",
+        "caption": "¿Méritocracia o dedocracia para elegir los directores Regionales del SENA? 🏛️ Dirigirlo exige conocer la entidad y el territorio. Si los co",
+        "reported_comments": 125,
+        "comments_analyzed": 25,
+        "apoyo_pct": 16,
+        "critica_pct": 4,
+        "demanda_pct": 28,
+        "neutro_pct": 52,
+        "net_sentiment": 12,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Por eso fue lo que votaron, les gusta una rosca"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Jacqueline yo necesito comunicarme con usted"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Gracias por alzar la voz... Ojalá no quiten los concursos de méritos en ningun establecimiento..."
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7695409339862977813",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "tiktok",
+        "date": "2026-10-11",
+        "permalink": "https://www.tiktok.com/@pedrolemusn/video/7695409339862977813",
+        "caption": "Lo dije muy estilo Medusa. 🤣",
+        "reported_comments": 51,
+        "comments_analyzed": 35,
+        "apoyo_pct": 97.1,
+        "critica_pct": 2.9,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 94.2,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Quedooo la M#nd$&&"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Qué bacanería! 🤩🌊 Playa Miramar es de esos espacios que dan gusto ver hechos realidad: más turismo, gastronomía y oportunidades para disfrutar de todo lo bonito que tiene nuestro"
+          }
+        ]
+      },
+      {
         "uid": "instagram::18178467919446649",
         "brand": "Pedro Lemus",
         "short": "Pedro Lemus",
@@ -124179,22 +124427,13 @@
         "caption": "¡El talento de Zeider nos llegó al corazón! ❤️🪗 Lo conocí en fundaveorg le hice la promesa y hoy tuve la alegría de entregarle su propio ac",
         "reported_comments": 709,
         "comments_analyzed": 12,
-        "apoyo_pct": 50,
+        "apoyo_pct": 0,
         "critica_pct": 0,
-        "demanda_pct": 8.3,
-        "neutro_pct": 41.7,
-        "net_sentiment": 50,
+        "demanda_pct": 0,
+        "neutro_pct": 100,
+        "net_sentiment": 0,
         "is_toxic_viral": false,
-        "sample_quotes": [
-          {
-            "sentiment": "demanda",
-            "text": "Sele puede operar los ojos solo prejunto"
-          },
-          {
-            "sentiment": "apoyo",
-            "text": "Aquí al que no se le salieron las lágrimas es por que no tiene sentimiento, Bendecido para bendecir"
-          }
-        ]
+        "sample_quotes": []
       },
       {
         "uid": "facebook::139184226549904_1678615503823023",
@@ -124206,20 +124445,16 @@
         "caption": "Domingo de vecinos, dominó y …",
         "reported_comments": 144,
         "comments_analyzed": 25,
-        "apoyo_pct": 32,
+        "apoyo_pct": 24,
         "critica_pct": 0,
-        "demanda_pct": 4,
-        "neutro_pct": 64,
-        "net_sentiment": 32,
+        "demanda_pct": 0,
+        "neutro_pct": 76,
+        "net_sentiment": 24,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
-            "sentiment": "demanda",
-            "text": "Cuando edchamos la Jugadita en la Plaza de Juan de Acosta, ahora que este terminada Pedro Lemus"
-          },
-          {
             "sentiment": "apoyo",
-            "text": "Domingo de vecinos, dominó, recorrer el Atlántico y darle gracias a Dios por todo porque se viene lo mejor para el departamento con Pedro Lemus 🇮🇩🙏🏻🙌🏻👷🏼‍♂️"
+            "text": "Excelente futuro gobernador Dios te siga bendiciendo grandemente por acá por San Felipe lo esperamos"
           }
         ]
       },
@@ -124233,18 +124468,13 @@
         "caption": "Hay etapas que terminan dejando mucho más que recuerdos: dejan aprendizajes, personas, propósito y nuevas formas de mirar el camino. Después",
         "reported_comments": 473,
         "comments_analyzed": 14,
-        "apoyo_pct": 85.7,
+        "apoyo_pct": 0,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 14.3,
-        "net_sentiment": 85.7,
+        "neutro_pct": 100,
+        "net_sentiment": 0,
         "is_toxic_viral": false,
-        "sample_quotes": [
-          {
-            "sentiment": "apoyo",
-            "text": "Estimada y admirada Jacky. En estos 13 años de labor en el SENA Regional Atlántico dejaste una huella imborrable de dedicación, entrega y amor por lo que haces. Vi tu video de desp"
-          }
-        ]
+        "sample_quotes": []
       },
       {
         "uid": "instagram::17912953272580050",
@@ -124256,18 +124486,13 @@
         "caption": "Según la más reciente encuesta de intención de voto para la Gobernación del Atlántico y el área metropolitana de Barranquilla publicada por ",
         "reported_comments": 11,
         "comments_analyzed": 6,
-        "apoyo_pct": 100,
+        "apoyo_pct": 0,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 0,
-        "net_sentiment": 100,
+        "neutro_pct": 100,
+        "net_sentiment": 0,
         "is_toxic_viral": false,
-        "sample_quotes": [
-          {
-            "sentiment": "apoyo",
-            "text": "Estamos con Ivan Vargas futuro gobernador del Atlántico."
-          }
-        ]
+        "sample_quotes": []
       },
       {
         "uid": "facebook::2085971974979562_1598378855430942",
@@ -124279,18 +124504,13 @@
         "caption": "Que Dios les conceda todos sus deseos y bendiga sus hogares. FELIZ NAVIDAD🎄🎁",
         "reported_comments": 345,
         "comments_analyzed": 25,
-        "apoyo_pct": 24,
+        "apoyo_pct": 0,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 76,
-        "net_sentiment": 24,
+        "neutro_pct": 100,
+        "net_sentiment": 0,
         "is_toxic_viral": false,
-        "sample_quotes": [
-          {
-            "sentiment": "apoyo",
-            "text": "Alfredito nuestro gobernador amigó. Cordial saludo. Feliz navidad 🎄."
-          }
-        ]
+        "sample_quotes": []
       },
       {
         "uid": "instagram::18377013145225531",
@@ -124302,18 +124522,13 @@
         "caption": "🥇130 años formando generaciones con excelencia, valores y compromiso. Hoy celebramos la historia y el legado del colegiobiffilasalle , una ",
         "reported_comments": 32,
         "comments_analyzed": 12,
-        "apoyo_pct": 91.7,
+        "apoyo_pct": 0,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 8.3,
-        "net_sentiment": 91.7,
+        "neutro_pct": 100,
+        "net_sentiment": 0,
         "is_toxic_viral": false,
-        "sample_quotes": [
-          {
-            "sentiment": "apoyo",
-            "text": "Felicidades !...T Altruismo es heredado genuino .tuviste un padre Maravilloso Jorgito te llevare siempre en mi Corazon ❤️"
-          }
-        ]
+        "sample_quotes": []
       },
       {
         "uid": "facebook::192916524094274_1024609003656089",
@@ -124325,16 +124540,222 @@
         "caption": "🥇130 años formando generaciones con excelencia, valores y compromiso. Hoy celebramos la historia y el legado del Colegio Biffi - La Salle ,",
         "reported_comments": 6,
         "comments_analyzed": 4,
-        "apoyo_pct": 75,
+        "apoyo_pct": 0,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 25,
-        "net_sentiment": 75,
+        "neutro_pct": 100,
+        "net_sentiment": 0,
+        "is_toxic_viral": false,
+        "sample_quotes": []
+      },
+      {
+        "uid": "instagram::18113576351115065",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "instagram",
+        "date": "2026-10-08",
+        "permalink": "https://www.instagram.com/reel/DeP5cXVRRBd/",
+        "caption": "He tomado una decisión: voy a ser candidata a la Gobernación del Atlántico. Llegó la hora de recuperar el Atlántico. Llegó la hora de lidera",
+        "reported_comments": 250,
+        "comments_analyzed": 9,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
         "is_toxic_viral": false,
         "sample_quotes": [
           {
             "sentiment": "apoyo",
-            "text": "Felicitaciones Toño por ser un egresado de el Biffi la Salle mis hijos estudiaron y mis nietos estudian con los hermanos la Sallista excelente colegio"
+            "text": "Éxitos Isa, que nunca te falte fuerza, valentía y compromiso para trabajar por nuestra gente, vamos con toda!!💪🏻❤️"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18111552548290050",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "instagram",
+        "date": "2026-11-21",
+        "permalink": "https://www.instagram.com/reel/DgBt3F2qq2A/",
+        "caption": "¡Barranquilla sí que sabe vivir el fútbol! 💙💛⚽ El Supermetro se llenó de pasión, alegría y emoción y celebramos juntos el triunfo de Boca ",
+        "reported_comments": 180,
+        "comments_analyzed": 7,
+        "apoyo_pct": 85.7,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 14.3,
+        "net_sentiment": 85.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "No improvisemos el nombre ya está escrito"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18082079945740642",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "instagram",
+        "date": "2026-11-25",
+        "permalink": "https://www.instagram.com/reel/DgLfW7MKWAS/",
+        "caption": "Un día ayudamos a construir esta plaza. Hoy son ellos quienes le dan vida.❤️🙌🏽 ¡Qué bacano ver cómo los espacios que ayudamos a construir ",
+        "reported_comments": 178,
+        "comments_analyzed": 12,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Espectacular siento que es una manera espectacular de a través del arte enseñar y por su puesto yo iría con mi madre y mis 2 hermanas"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7659525692572372242",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "tiktok",
+        "date": "2026-07-06",
+        "permalink": "https://www.tiktok.com/@jaquerojassolano/video/7659525692572372242",
+        "caption": "Alexander, estamos orgullosos de ti 🕊️siempre serás inspiración ❤️",
+        "reported_comments": 247,
+        "comments_analyzed": 34,
+        "apoyo_pct": 5.9,
+        "critica_pct": 0,
+        "demanda_pct": 2.9,
+        "neutro_pct": 91.2,
+        "net_sentiment": 5.9,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "A mí hija el Sena le negó el derecho de certificarse y perdió todo el tiempo que estudió con tanto sacrificio 🥹😭 Somos unas familia de escasos recursos y no es justo"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "La doctora Jackelin tan linda y humana como siempre hace 10 años estudie en el sena mi tecnólogo y tuve la dicha de conocerla en un evento, siempre me pareció linda, bondadosa, sol"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::17997003176992932",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "instagram",
+        "date": "2026-08-01",
+        "permalink": "https://www.instagram.com/reel/DbgmLlosU5q/",
+        "caption": "“Algunas personas pasan la vida buscando a su alma gemela. Yo tuve el privilegio de nacer junto a la mía. Feliz cumpleaños, manita.” maybeli",
+        "reported_comments": 224,
+        "comments_analyzed": 13,
+        "apoyo_pct": 84.6,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 15.4,
+        "net_sentiment": 84.6,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Amen, que linda ❤️"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::17875838394637940",
+        "brand": "Iván Vargas",
+        "short": "Iván Vargas",
+        "platform": "instagram",
+        "date": "2026-10-28",
+        "permalink": "https://www.instagram.com/reel/DfC0HjhR-MR/",
+        "caption": "¡La energía de los jóvenes del Atlántico es imparable! ⚡️🔥 Así se viven nuestros encuentros: un espacio de diálogo abierto, ideas frescas …",
+        "reported_comments": 10,
+        "comments_analyzed": 7,
+        "apoyo_pct": 14.3,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 85.7,
+        "net_sentiment": 14.3,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Con Atlántico en el Corazón! 🫶🏽❤️‍🔥"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18118041848145332",
+        "brand": "Iván Vargas",
+        "short": "Iván Vargas",
+        "platform": "instagram",
+        "date": "2026-12-11",
+        "permalink": "https://www.instagram.com/reel/DgzqoagR2fx/",
+        "caption": "¡Familia del Atlántico! Los números confirman el respaldo de nuestra gente: ¡Iván Vargas ya alcanza el 15.5% en intención de voto! 💪🏽🇨\ud83c…",
+        "reported_comments": 10,
+        "comments_analyzed": 8,
+        "apoyo_pct": 87.5,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 12.5,
+        "net_sentiment": 87.5,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "excelente vamos con todo ...futuro gobernador del pueblo y para el pueblo"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18138987583635925",
+        "brand": "Iván Vargas",
+        "short": "Iván Vargas",
+        "platform": "instagram",
+        "date": "2026-10-31",
+        "permalink": "https://www.instagram.com/reel/DfKwM2URk0P/",
+        "caption": "Iván Vargas, recorre el Atlántico afiliando simpatizantes y sale a escuchar de primera mano las preocupaciones de la gente en Polonuevo, la ",
+        "reported_comments": 10,
+        "comments_analyzed": 7,
+        "apoyo_pct": 85.7,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 14.3,
+        "net_sentiment": 85.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "#iváneselman #ivánnosune #ivánnosrepresenta #AtlánticoEnElCorazón 🫶 : con el pueblo, por el pueblo y para el pueblo... ¡nada sin el pueblo!"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::192916524094274_899525512831106",
+        "brand": "José Antonio Segebre",
+        "short": "J. A. Segebre",
+        "platform": "facebook",
+        "date": "2026-03-06",
+        "permalink": "https://www.facebook.com/1136184025831919/posts/899525512831106?substory_index=2771909659815453",
+        "caption": "",
+        "reported_comments": 76,
+        "comments_analyzed": 35,
+        "apoyo_pct": 65.7,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 34.3,
+        "net_sentiment": 65.7,
+        "is_toxic_viral": false,
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Dios le bendiga"
           }
         ]
       }
