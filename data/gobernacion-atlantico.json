@@ -123795,5 +123795,41 @@
     },
     "voice_script_45s": "Hola Isabella, este es tu reporte rápido de PolitikAds al corte del 2026-12-26. En los últimos noventa días vas en el puesto número 3, con el 13,9 por ciento de la conversación, detrás de Pedro Lemus que lidera con el 56,4 por ciento. En pauta política de Meta lideras con 2,0 millones de pesos en 17 anuncios. En prensa regional tenemos 3 menciones de riesgo alto sobre tu nombre; vale la pena revisar vocería preventiva hoy. Mi jugada recomendada para mañana: Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable. Tienes el detalle y los enlaces listos en tu tablero de PolitikAds.",
     "wa_message": "🚨 *POLITIKADS SENTINEL™ · GOBERNACIÓN DEL ATLÁNTICO*\n_Corte cerrado: 2026-12-26 · Ventana 90d (155,4 mil int.)_\n\n🎯 *Isabella Pulgar:* Puesto *#3* (13,9% de cuota, a 42,5 pp de Pedro Lemus).\n💰 *Pauta Meta (I-06):* Isabella Pulgar lidera con *$1,99 M COP* (17 anuncios).\n📰 *Prensa 360° (I-07):* 128 menciones · líder: *Isabella Pulgar* (36.7%) · ⚠️ 3 riesgo alto.\n\n🔔 *Top alertas activas (10):*\n   🔴 Riesgo propio: 1 anuncio(s) de Isabella Pulgar sin descargo electoral\n   🔴 Isabella Pulgar: Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que buscará ser gobernadora del Atlántico\n   🔴 Isabella Pulgar: \"La apoyaré en este proyecto\": Eduardo Pulgar confirma que su hija, Isabella Pulgar, aspirará a la Gobernación del Atlántico\n\n⚡ *Jugadas de la semana:*\n   1. Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable.\n   2. Auditar «Anuncios activos» de Jacqueline Rojas (10 señales Shield™ con $0 política declarada).\n\n🔗 Tablero en vivo: https://atlantico.politikads.com\n_PolitikAds · Inteligencia Electoral Digital_"
+  },
+  "first_party_insights": {
+    "version": "vault-1.0",
+    "status": "not_connected",
+    "last_checked_at": "2026-12-31T06:47:41.836Z",
+    "has_demographics": false,
+    "unlockable_metrics": [
+      "Alcance privado único (no estimado)",
+      "Retención de video y reproducción promedio",
+      "Demografía real por edad y género",
+      "Distribución exacta por ciudades y municipios"
+    ]
+  },
+  "data_vault": {
+    "version": "vault-1.0",
+    "integrity_status": "verified",
+    "last_backup_date": "2026-12-31",
+    "daily_backups_count": 1,
+    "monthly_archives_count": 1,
+    "coverage_start": "2026-01-01",
+    "last_closed_day": "2026-12-26",
+    "coverage_days": 360,
+    "profile_count": 20,
+    "post_count": 1151,
+    "reach_coverage_pct": 56.2,
+    "impressions_coverage_pct": 77.2,
+    "saves_coverage_pct": 20.2,
+    "video_views_coverage_pct": 51.5,
+    "layers": {
+      "topics": true,
+      "posture": true,
+      "radar": true,
+      "adwatch": true,
+      "sentinel": true,
+      "first_party": false
+    }
   }
 }
