@@ -123629,11 +123629,11 @@
   },
   "sentinel_alerts": {
     "version": "sentinel-1.0",
-    "generated_at": "2026-12-31T19:16:17.697Z",
+    "generated_at": "2026-12-31T19:46:43.668Z",
     "cutoff_date": "2026-12-26",
     "alert_count": 13,
-    "critical_count": 6,
-    "high_count": 7,
+    "critical_count": 7,
+    "high_count": 6,
     "alerts": [
       {
         "id": "adwatch-nodisc-Isabella Pulgar Mota-2026-12-28-1",
@@ -123720,6 +123720,20 @@
         "chartCode": "I-07"
       },
       {
+        "id": "sentiment-toxic-tiktok::7605937612754373909",
+        "category": "rival",
+        "severity": "critical",
+        "badge": "Sentiment™ · Rechazo propio",
+        "title": "Isabella Pulgar: 64,3% de crítica en comentarios (tiktok)",
+        "summary": "2026-02-12 · 14 comentarios auditados (0% apoyo vs. 64,3% crítica).",
+        "action": "Revisar de inmediato los reclamos del post y preparar respuesta empática o video aclaratorio.",
+        "date": "2026-02-12",
+        "brand": "Isabella Pulgar",
+        "url": "https://www.tiktok.com/@isabellapulgar/video/7605937612754373909",
+        "targetTab": "insights",
+        "chartCode": "I-08"
+      },
+      {
         "id": "adwatch-leader-Isabella Pulgar Mota-2026-12-28-1991770",
         "category": "adwatch",
         "severity": "high",
@@ -123795,25 +123809,11 @@
         "severity": "high",
         "badge": "Sentiment™ · Viralidad tóxica",
         "title": "Alfredo Varela: 54,2% de crítica en comentarios (tiktok)",
-        "summary": "2026-11-26 · 24 comentarios auditados (29,2% apoyo vs. 54,2% crítica).",
+        "summary": "2026-11-26 · 24 comentarios auditados (33,3% apoyo vs. 54,2% crítica).",
         "action": "Oportunidad: la audiencia está rechazando este ángulo de Alfredo Varela; capitalizar con propuesta opuesta.",
         "date": "2026-11-26",
         "brand": "Alfredo Varela",
         "url": "https://www.tiktok.com/@alfrevarelad/video/7712531643021528328",
-        "targetTab": "insights",
-        "chartCode": "I-08"
-      },
-      {
-        "id": "sentiment-toxic-facebook::2085971974979562_1371420094793487",
-        "category": "rival",
-        "severity": "high",
-        "badge": "Sentiment™ · Viralidad tóxica",
-        "title": "Alfredo Varela: 48,6% de crítica en comentarios (facebook)",
-        "summary": "2026-04-11 · 35 comentarios auditados (5,7% apoyo vs. 48,6% crítica).",
-        "action": "Oportunidad: la audiencia está rechazando este ángulo de Alfredo Varela; capitalizar con propuesta opuesta.",
-        "date": "2026-04-11",
-        "brand": "Alfredo Varela",
-        "url": "https://www.facebook.com/reel/26800552582896445/",
         "targetTab": "insights",
         "chartCode": "I-08"
       }
@@ -123876,172 +123876,209 @@
   },
   "comment_sentiment": {
     "version": "sentiment-1.0",
-    "generated_at": "2026-12-31T19:09:48.753Z",
+    "generated_at": "2026-12-31T19:40:40.532Z",
     "classified_by": "PolitikAds Sentiment™ AI",
-    "posts_analyzed": 29,
-    "total_comments_analyzed": 570,
+    "posts_analyzed": 43,
+    "total_comments_analyzed": 823,
+    "universe_comments_total": 27074,
+    "universe_by_platform": {
+      "instagram": 15529,
+      "facebook": 8271,
+      "tiktok": 3274
+    },
     "platforms_covered": [
       "tiktok",
-      "facebook",
-      "instagram"
+      "instagram",
+      "facebook"
     ],
-    "apoyo_pct": 37.5,
-    "critica_pct": 16,
-    "demanda_pct": 9.1,
-    "neutro_pct": 37.4,
-    "net_sentiment": 21.5,
-    "toxic_comments_count": 12,
-    "toxic_posts_count": 5,
-    "ai_summary": "Sobre 570 comentarios reales en 29 posts (TIKTOK, FACEBOOK, INSTAGRAM), el ecosistema cierra con 37,5% de apoyo, 9,1% de demanda y 16% de crítica, liderados por reclamos en «Corrupción y transparencia» y «Gestión y territorio». Mejor clima neto: Pedro Lemus (+62,6 pts); mayor rechazo: Alfredo Varela (-10,4 pts · 5 post(s) con viralidad tóxica en total).",
+    "apoyo_pct": 51.4,
+    "critica_pct": 12.5,
+    "demanda_pct": 10.4,
+    "neutro_pct": 25.6,
+    "net_sentiment": 38.9,
+    "toxic_comments_count": 19,
+    "toxic_posts_count": 6,
+    "ai_summary": "Sobre 823 comentarios reales en 43 posts (TIKTOK, INSTAGRAM, FACEBOOK), el ecosistema cierra con 51,4% de apoyo, 10,4% de demanda y 12,5% de crítica, liderados por reclamos en «Corrupción y transparencia» y «Gestión y territorio». Mejor clima neto: J. A. Segebre (+60,8 pts); mayor rechazo: Alfredo Varela (-3,9 pts · 6 post(s) con viralidad tóxica en total).",
     "by_brand": [
+      {
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "posts_analyzed": 11,
+        "comments_analyzed": 253,
+        "apoyo": 147,
+        "critica": 3,
+        "demanda": 27,
+        "neutro": 76,
+        "apoyo_pct": 58.1,
+        "critica_pct": 1.2,
+        "demanda_pct": 10.7,
+        "neutro_pct": 30,
+        "net_sentiment": 56.9,
+        "top_demand": "Vías e infraestructura",
+        "toxic_comments": 1,
+        "toxic_posts": 0
+      },
       {
         "brand": "Alfredo Varela",
         "short": "Alfredo Varela",
         "posts_analyzed": 5,
         "comments_analyzed": 154,
-        "apoyo": 41,
-        "critica": 57,
-        "demanda": 20,
+        "apoyo": 47,
+        "critica": 53,
+        "demanda": 18,
         "neutro": 36,
-        "apoyo_pct": 26.6,
-        "critica_pct": 37,
-        "demanda_pct": 13,
+        "apoyo_pct": 30.5,
+        "critica_pct": 34.4,
+        "demanda_pct": 11.7,
         "neutro_pct": 23.4,
-        "net_sentiment": -10.4,
-        "top_demand": "Gestión y territorio",
-        "toxic_comments": 4,
+        "net_sentiment": -3.9,
+        "top_demand": "Corrupción y transparencia",
+        "toxic_comments": 7,
         "toxic_posts": 3
       },
       {
         "brand": "Jacqueline Rojas",
         "short": "Jacqueline Rojas",
-        "posts_analyzed": 5,
-        "comments_analyzed": 117,
-        "apoyo": 22,
-        "critica": 3,
-        "demanda": 29,
-        "neutro": 63,
-        "apoyo_pct": 18.8,
-        "critica_pct": 2.6,
-        "demanda_pct": 24.8,
-        "neutro_pct": 53.8,
-        "net_sentiment": 16.2,
+        "posts_analyzed": 7,
+        "comments_analyzed": 145,
+        "apoyo": 50,
+        "critica": 4,
+        "demanda": 31,
+        "neutro": 60,
+        "apoyo_pct": 34.5,
+        "critica_pct": 2.8,
+        "demanda_pct": 21.4,
+        "neutro_pct": 41.4,
+        "net_sentiment": 31.7,
         "top_demand": "Corrupción y transparencia",
         "toxic_comments": 0,
         "toxic_posts": 0
+      },
+      {
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "posts_analyzed": 10,
+        "comments_analyzed": 128,
+        "apoyo": 79,
+        "critica": 28,
+        "demanda": 9,
+        "neutro": 12,
+        "apoyo_pct": 61.7,
+        "critica_pct": 21.9,
+        "demanda_pct": 7,
+        "neutro_pct": 9.4,
+        "net_sentiment": 39.8,
+        "top_demand": "Corrupción y transparencia",
+        "toxic_comments": 5,
+        "toxic_posts": 2
       },
       {
         "brand": "José Antonio Segebre",
         "short": "J. A. Segebre",
         "posts_analyzed": 5,
         "comments_analyzed": 102,
-        "apoyo": 41,
-        "critica": 13,
-        "demanda": 0,
-        "neutro": 48,
-        "apoyo_pct": 40.2,
-        "critica_pct": 12.7,
-        "demanda_pct": 0,
-        "neutro_pct": 47.1,
-        "net_sentiment": 27.5,
+        "apoyo": 70,
+        "critica": 8,
+        "demanda": 1,
+        "neutro": 23,
+        "apoyo_pct": 68.6,
+        "critica_pct": 7.8,
+        "demanda_pct": 1,
+        "neutro_pct": 22.5,
+        "net_sentiment": 60.8,
         "top_demand": "Corrupción y transparencia",
         "toxic_comments": 2,
-        "toxic_posts": 1
-      },
-      {
-        "brand": "Pedro Lemus",
-        "short": "Pedro Lemus",
-        "posts_analyzed": 5,
-        "comments_analyzed": 91,
-        "apoyo": 58,
-        "critica": 1,
-        "demanda": 0,
-        "neutro": 32,
-        "apoyo_pct": 63.7,
-        "critica_pct": 1.1,
-        "demanda_pct": 0,
-        "neutro_pct": 35.2,
-        "net_sentiment": 62.6,
-        "top_demand": "Vías e infraestructura",
-        "toxic_comments": 1,
         "toxic_posts": 0
-      },
-      {
-        "brand": "Isabella Pulgar Mota",
-        "short": "Isabella Pulgar",
-        "posts_analyzed": 4,
-        "comments_analyzed": 65,
-        "apoyo": 38,
-        "critica": 16,
-        "demanda": 3,
-        "neutro": 8,
-        "apoyo_pct": 58.5,
-        "critica_pct": 24.6,
-        "demanda_pct": 4.6,
-        "neutro_pct": 12.3,
-        "net_sentiment": 33.9,
-        "top_demand": "Corrupción y transparencia",
-        "toxic_comments": 3,
-        "toxic_posts": 1
       },
       {
         "brand": "Iván Vargas",
         "short": "Iván Vargas",
         "posts_analyzed": 5,
         "comments_analyzed": 41,
-        "apoyo": 14,
-        "critica": 1,
+        "apoyo": 30,
+        "critica": 7,
         "demanda": 0,
-        "neutro": 26,
-        "apoyo_pct": 34.1,
-        "critica_pct": 2.4,
+        "neutro": 4,
+        "apoyo_pct": 73.2,
+        "critica_pct": 17.1,
         "demanda_pct": 0,
-        "neutro_pct": 63.4,
-        "net_sentiment": 31.7,
-        "top_demand": "Empleo y economía",
-        "toxic_comments": 2,
-        "toxic_posts": 0
+        "neutro_pct": 9.8,
+        "net_sentiment": 56.1,
+        "top_demand": "Corrupción y transparencia",
+        "toxic_comments": 4,
+        "toxic_posts": 1
       }
     ],
     "top_demands": [
       {
         "topic": "Corrupción y transparencia",
-        "count": 40,
-        "pct": 38.1,
-        "sample_quote": "Ojalá porque en Barranquilla estamos como acostumbrados al show, somos un poco \"showceros\", y a la regaladera. Tenemos muchos problemas serios como para estar montando ge"
+        "count": 60,
+        "pct": 39.7,
+        "sample_quote": "En lugar de eliminar los concursos, lo que debería hacerse es mejorar su eficiencia, reducir las demoras y garantizar procesos transparentes. El Estado debe brindar oport"
       },
       {
         "topic": "Gestión y territorio",
-        "count": 22,
-        "pct": 21,
-        "sample_quote": "Doctor alfredo Dios lo bendiga grandemente .las hacedoras y la presidenta damaris prtega de campeche lo estamos solicitando y compartir con usted nuestro proyecto."
-      },
-      {
-        "topic": "Empleo y economía",
-        "count": 16,
-        "pct": 15.2,
-        "sample_quote": "Iván Vargas, próximo Gobernador del Atlántico, del pueblo para el pueblo. Tomando su cafécito antes que suba el IVA de la Patria Milagro."
+        "count": 29,
+        "pct": 19.2,
+        "sample_quote": "se merece lo mejor que a cualquiera le puedan dar ya sea como una persona pero también este es un joya y dejarla que se destruya así sin más allá da mucha pena es más que"
       },
       {
         "topic": "Vías e infraestructura",
-        "count": 11,
-        "pct": 10.5,
-        "sample_quote": "No se olvide de la gran vía ajjajajaja que la entregaban en diciembre ya quedó pa marzo ajajjaja esa politica rancia ."
+        "count": 26,
+        "pct": 17.2,
+        "sample_quote": "Excelente por el bien del departamento es indispensable la iluminacion en las carreteras para mayor seguridad para los que viajan y transistan sobrentodo horas de las noc"
       },
       {
-        "topic": "Salud y educación",
-        "count": 8,
-        "pct": 7.6,
-        "sample_quote": "A mí hija el Sena le negó el derecho de certificarse y perdió todo el tiempo que estudió con tanto sacrificio 🥹😭 Somos unas familia de escasos recursos y no es justo"
+        "topic": "Empleo y economía",
+        "count": 24,
+        "pct": 15.9,
+        "sample_quote": "primero recuperarlo y ponerlo a trabajar en el turismo por el río Magdalena desde Barranquilla hasta Suan , ida y vuelta parando en los diferentes pueblos a escuchar sus "
       },
       {
         "topic": "Seguridad y orden público",
-        "count": 6,
-        "pct": 5.7,
-        "sample_quote": "En seguridad falta mano dura de los jueces por según duran 3 meses porque no presentan un peligro para la sociedad y por eso entran hasta riéndose cuando los cogen presos"
+        "count": 7,
+        "pct": 4.6,
+        "sample_quote": "Seguridad vial, no significa solo seguridad para los conductores, es también para los peatones , la gente que le toca caminar a través de la oscuridad, entonces esto es d"
+      },
+      {
+        "topic": "Salud y educación",
+        "count": 3,
+        "pct": 2,
+        "sample_quote": "A mí hija el Sena le negó el derecho de certificarse y perdió todo el tiempo que estudió con tanto sacrificio 🥹😭 Somos unas familia de escasos recursos y no es justo"
       }
     ],
     "analyzed_posts": [
+      {
+        "uid": "tiktok::7605937612754373909",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "tiktok",
+        "date": "2026-02-12",
+        "permalink": "https://www.tiktok.com/@isabellapulgar/video/7605937612754373909",
+        "caption": "Yo me pregunto, ¿dónde está el Gobernador cuando se presentan situaciones como estas? ¿A qué se dedican las personas de la Secretaría de Cul",
+        "reported_comments": 36,
+        "comments_analyzed": 14,
+        "apoyo_pct": 0,
+        "critica_pct": 64.3,
+        "demanda_pct": 7.1,
+        "neutro_pct": 28.6,
+        "net_sentiment": -64.3,
+        "is_toxic_viral": true,
+        "demands_counts": {
+          "Corrupción y transparencia": 4,
+          "Gestión y territorio": 1
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Mi pregunta es que tanto reina con una es suficiente"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "La gobernación debe proteger la tradición y la cultura del departamento, porque Carnaval no es una caseta y una tarima ojo🤨"
+          }
+        ]
+      },
       {
         "uid": "tiktok::7694733636020555026",
         "brand": "Isabella Pulgar Mota",
@@ -124058,6 +124095,9 @@
         "neutro_pct": 13.6,
         "net_sentiment": -31.8,
         "is_toxic_viral": true,
+        "demands_counts": {
+          "Corrupción y transparencia": 6
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124079,12 +124119,13 @@
         "caption": "Me hackearon. Les cuento qué pasó. 👆 Por aquí seguiremos hablando, ¡los leo! 💬 #atlantico",
         "reported_comments": 43,
         "comments_analyzed": 24,
-        "apoyo_pct": 29.2,
+        "apoyo_pct": 33.3,
         "critica_pct": 54.2,
         "demanda_pct": 0,
-        "neutro_pct": 16.7,
-        "net_sentiment": -25,
+        "neutro_pct": 12.5,
+        "net_sentiment": -20.9,
         "is_toxic_viral": true,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124093,6 +124134,37 @@
           {
             "sentiment": "apoyo",
             "text": "Mil bendiciones mi futuro gobernador"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18099977696418000",
+        "brand": "Iván Vargas",
+        "short": "Iván Vargas",
+        "platform": "instagram",
+        "date": "2026-10-15",
+        "permalink": "https://www.instagram.com/reel/Deht4yjR2j6/",
+        "caption": "El pueblo se hizo sentir este 14 de Octubre en las calles, el mensaje fue claro, aquí estamos más fuertes y no vamos a dejar que ningún gobi",
+        "reported_comments": 44,
+        "comments_analyzed": 13,
+        "apoyo_pct": 38.5,
+        "critica_pct": 53.8,
+        "demanda_pct": 0,
+        "neutro_pct": 7.7,
+        "net_sentiment": -15.3,
+        "is_toxic_viral": true,
+        "demands_counts": {
+          "Corrupción y transparencia": 2,
+          "Gestión y territorio": 2
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "🇨🇴🌹🕊️❤️ PRIMERA MARCHA NACIONAL, CONTRA EL GOBIERNO DEL FILIPICHIN ABELARDO DE LA ESPRIELLA BARRANQUILLA 2026. Barranquilleros y Barranquilleras, presentes en la Primera Marcha"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "SEÑOR , QUE BIEN USTED ES UN HOMBRE DIGNO QUE AFIRMA LA VERDAD Y SIN MIEDO COMO UN BUEN PATRIOTA"
           }
         ]
       },
@@ -124106,12 +124178,18 @@
         "caption": "Un Departamento con todo el potencial, pero con retos que no se pueden ignorar. Seguridad, agua y ejecución de obras siguen siendo tareas p…",
         "reported_comments": 789,
         "comments_analyzed": 35,
-        "apoyo_pct": 5.7,
+        "apoyo_pct": 8.6,
         "critica_pct": 48.6,
-        "demanda_pct": 37.1,
+        "demanda_pct": 34.3,
         "neutro_pct": 8.6,
-        "net_sentiment": -42.9,
+        "net_sentiment": -40,
         "is_toxic_viral": true,
+        "demands_counts": {
+          "Corrupción y transparencia": 9,
+          "Gestión y territorio": 6,
+          "Seguridad y orden público": 4,
+          "Vías e infraestructura": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124119,11 +124197,11 @@
           },
           {
             "sentiment": "demanda",
-            "text": "Mejor calidad de vida para todo el Atlántico"
+            "text": "Aja y tu q vas a hacer ??? No es solo criticar, es tener propuestas acertadas"
           },
           {
             "sentiment": "apoyo",
-            "text": "Ese es el Man q necesitamos en el Atlántico"
+            "text": "VIVA CHARRRRRR HABLEN O NO ES EL ÚNICO Q LE HA CAMBIADO LA CARA BARRAQUILLA"
           }
         ]
       },
@@ -124138,11 +124216,16 @@
         "reported_comments": 561,
         "comments_analyzed": 35,
         "apoyo_pct": 37.1,
-        "critica_pct": 48.6,
+        "critica_pct": 40,
         "demanda_pct": 8.6,
-        "neutro_pct": 5.7,
-        "net_sentiment": -11.5,
+        "neutro_pct": 14.3,
+        "net_sentiment": -2.9,
         "is_toxic_viral": true,
+        "demands_counts": {
+          "Servicios públicos y tarifas": 1,
+          "Corrupción y transparencia": 3,
+          "Seguridad y orden público": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124159,6 +124242,42 @@
         ]
       },
       {
+        "uid": "instagram::17907740076558234",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "instagram",
+        "date": "2026-09-26",
+        "permalink": "https://www.instagram.com/reel/DdwVI0Txt1U/",
+        "caption": "Normalmente en los primeros CIEN días de gobierno se anuncian unas victorias tempranas y se comienza a ver lo que serán los proyectos para l",
+        "reported_comments": 330,
+        "comments_analyzed": 11,
+        "apoyo_pct": 45.5,
+        "critica_pct": 36.4,
+        "demanda_pct": 18.2,
+        "neutro_pct": 0,
+        "net_sentiment": 9.1,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Vías e infraestructura": 3,
+          "Gestión y territorio": 2,
+          "Servicios públicos y tarifas": 1
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "Este señor es un irresponsable e incapaz!!!! Tiene el Atlántico sometido al abandono."
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Cuánto te demorarías en hacer 10 canchas de tennis, estilo parque de raquetas?"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Isabella excelente. te queremos como gobernadora del Atlántico 🙌"
+          }
+        ]
+      },
+      {
         "uid": "facebook::192916524094274_961215153328808",
         "brand": "José Antonio Segebre",
         "short": "J. A. Segebre",
@@ -124168,20 +124287,23 @@
         "caption": "Hoy somos más los que creemos en una forma distinta de hacer política: con ideas, respeto y convicción. 🙌🏼 Gracias a cada amigo, voluntar…",
         "reported_comments": 33,
         "comments_analyzed": 25,
-        "apoyo_pct": 12,
-        "critica_pct": 44,
+        "apoyo_pct": 52,
+        "critica_pct": 32,
         "demanda_pct": 0,
-        "neutro_pct": 44,
-        "net_sentiment": -32,
-        "is_toxic_viral": true,
+        "neutro_pct": 16,
+        "net_sentiment": 20,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Corrupción y transparencia": 3
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Fajardo es un caballero...Habla con tranquilidad, sin ofender a nadie..."
+            "text": "Ojalá porque en Barranquilla estamos como acostumbrados al show, somos un poco \"showceros\", y a la regaladera. Tenemos muchos problemas serios como para estar montando gente que no"
           },
           {
             "sentiment": "apoyo",
-            "text": "Para mí es un orgullo ver personas tan valiosas en su esencia y a pesar de la desventaja que hemos tenido en esta campaña presidencial, seguimos fiel a nuestros principios de trans"
+            "text": "Fajardo es un caballero...Habla con tranquilidad, sin ofender a nadie..."
           }
         ]
       },
@@ -124195,12 +124317,16 @@
         "caption": "Las tradiciones también son oportunidades. Hoy, acompañar a las hacedoras de Sibarco es seguir apostándole a su trabajo, a su dignidad y a l",
         "reported_comments": 172,
         "comments_analyzed": 35,
-        "apoyo_pct": 54.3,
-        "critica_pct": 28.6,
-        "demanda_pct": 11.4,
+        "apoyo_pct": 60,
+        "critica_pct": 25.7,
+        "demanda_pct": 8.6,
         "neutro_pct": 5.7,
-        "net_sentiment": 25.7,
+        "net_sentiment": 34.3,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Corrupción y transparencia": 4,
+          "Empleo y economía": 2
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124217,83 +124343,105 @@
         ]
       },
       {
-        "uid": "instagram::17907740076558234",
+        "uid": "tiktok::7710032356886711572",
         "brand": "Isabella Pulgar Mota",
         "short": "Isabella Pulgar",
-        "platform": "instagram",
-        "date": "2026-09-26",
-        "permalink": "https://www.instagram.com/reel/DdwVI0Txt1U/",
-        "caption": "Normalmente en los primeros CIEN días de gobierno se anuncian unas victorias tempranas y se comienza a ver lo que serán los proyectos para l",
-        "reported_comments": 330,
-        "comments_analyzed": 11,
-        "apoyo_pct": 45.5,
-        "critica_pct": 18.2,
-        "demanda_pct": 18.2,
-        "neutro_pct": 18.2,
-        "net_sentiment": 27.3,
+        "platform": "tiktok",
+        "date": "2026-11-19",
+        "permalink": "https://www.tiktok.com/@isabellapulgar/video/7710032356886711572",
+        "caption": "A veces hay que sacar fuerzas, para transformar el dolor y la tristeza en esperanza. Hay momentos y situaciones que uno ve en los municipio…",
+        "reported_comments": 12,
+        "comments_analyzed": 10,
+        "apoyo_pct": 40,
+        "critica_pct": 10,
+        "demanda_pct": 30,
+        "neutro_pct": 20,
+        "net_sentiment": 30,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Gestión y territorio": 2,
+          "Corrupción y transparencia": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Pero en octubre van a entregar la gran vía 😂"
+            "text": "Claro; en desgobiernos corruptos y politiqueros donde clanes se adueñan del destino de los recursos de los municipios sucede eso.."
           },
           {
             "sentiment": "demanda",
-            "text": "Cuánto te demorarías en hacer 10 canchas de tennis, estilo parque de raquetas?"
+            "text": "En alcalde debería prestar más atención a este tipo de problemáticas pero para el solo existe el fútbol y sus olímpicas"
           },
           {
             "sentiment": "apoyo",
-            "text": "Isabella excelente. te queremos como gobernadora del Atlántico 🙌"
+            "text": "Así es Dra Isabella hay mucha necesidad se requiere una verdadera Gobernadora que direcciones los recursos a donde tiene que llegar y estoy seguro que usted vas ser un cambio Posit"
           }
         ]
       },
       {
-        "uid": "instagram::18099977696418000",
-        "brand": "Iván Vargas",
-        "short": "Iván Vargas",
+        "uid": "tiktok::7701524967594167558",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "tiktok",
+        "date": "2026-10-27",
+        "permalink": "https://www.tiktok.com/@jaquerojassolano/video/7701524967594167558",
+        "caption": "¿Méritocracia o dedocracia para elegir los directores Regionales del SENA? 🏛️ Dirigirlo exige conocer la entidad y el territorio. Si los co",
+        "reported_comments": 125,
+        "comments_analyzed": 25,
+        "apoyo_pct": 20,
+        "critica_pct": 8,
+        "demanda_pct": 32,
+        "neutro_pct": 40,
+        "net_sentiment": 12,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Corrupción y transparencia": 17
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "esa es la excusa barata de gobierno lo q realmente quiere es obediencia y controlar políticamente todos los puestos públicos ya empezó la dictadura y no fue con petro"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "yo participe en un proceso para docente por mérito y aunque ocupe el primer puesto en algunas pruebas no pude vincularme por qué entraba el amigo de ..."
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Gracias por alzar la voz... Ojalá no quiten los concursos de méritos en ningun establecimiento..."
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18622617727002621",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
         "platform": "instagram",
-        "date": "2026-10-15",
-        "permalink": "https://www.instagram.com/reel/Deht4yjR2j6/",
-        "caption": "El pueblo se hizo sentir este 14 de Octubre en las calles, el mensaje fue claro, aquí estamos más fuertes y no vamos a dejar que ningún gobi",
-        "reported_comments": 44,
+        "date": "2026-10-03",
+        "permalink": "https://www.instagram.com/reel/DeC8Lncqbs4/",
+        "caption": "soledadmarmorales te dije que todavía te faltaba mucho más por conocer del Atlántico… 🏖️ Después de Punta Astilleros, nos fuimos a Playa Mi",
+        "reported_comments": 160,
         "comments_analyzed": 13,
-        "apoyo_pct": 0,
+        "apoyo_pct": 46.2,
         "critica_pct": 7.7,
-        "demanda_pct": 0,
-        "neutro_pct": 92.3,
-        "net_sentiment": -7.7,
+        "demanda_pct": 23.1,
+        "neutro_pct": 23.1,
+        "net_sentiment": 38.5,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Vías e infraestructura": 2
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
-            "text": "Pa joderte loco incoherente"
-          }
-        ]
-      },
-      {
-        "uid": "facebook::192916524094274_947858544664469",
-        "brand": "José Antonio Segebre",
-        "short": "J. A. Segebre",
-        "platform": "facebook",
-        "date": "2026-05-06",
-        "permalink": "https://www.facebook.com/reel/1539309741088887/",
-        "caption": "La democracia se fortalece cuando elegimos por convicción y no por presión. 🗳️🇨🇴 Hoy Colombia tiene más voces, más ideas y más opciones.…",
-        "reported_comments": 35,
-        "comments_analyzed": 26,
-        "apoyo_pct": 57.7,
-        "critica_pct": 7.7,
-        "demanda_pct": 0,
-        "neutro_pct": 34.6,
-        "net_sentiment": 50,
-        "is_toxic_viral": false,
-        "sample_quotes": [
+            "text": "Todo muy bonito pero la nadadora no se está como rara 😂😂 bueno si fué donación está bien pero yo en lo personal no pagaría ni cinco"
+          },
           {
-            "sentiment": "critica",
-            "text": "Es un impresentable hay que hacer una colecta para comprarle ropa y correa."
+            "sentiment": "demanda",
+            "text": "Puras redes, puerto Colombia le falta administración para entrar es una tortura todo sucio y las calles en mantenimiento, igual que el muelle solo vendedores y sucio."
           },
           {
             "sentiment": "apoyo",
-            "text": "Vamos con Sergio Fajardo"
+            "text": "Que hermoso vamos con todas Pedro Lemusn"
           }
         ]
       },
@@ -124307,12 +124455,16 @@
         "caption": "Estoy buscando gente👀 #fyp #atlantico #estudiantes #convocatoria",
         "reported_comments": 196,
         "comments_analyzed": 31,
-        "apoyo_pct": 16.1,
+        "apoyo_pct": 12.9,
         "critica_pct": 6.5,
-        "demanda_pct": 67.7,
-        "neutro_pct": 9.7,
-        "net_sentiment": 9.6,
+        "demanda_pct": 61.3,
+        "neutro_pct": 19.4,
+        "net_sentiment": 6.4,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Empleo y economía": 1,
+          "Salud y educación": 2
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124338,12 +124490,16 @@
         "caption": "He tomado una decisión: voy a ser candidata a la Gobernación del Atlántico. Llegó la hora de recuperar el Atlántico. Llegó la hora de lid…",
         "reported_comments": 58,
         "comments_analyzed": 23,
-        "apoyo_pct": 78.3,
+        "apoyo_pct": 82.6,
         "critica_pct": 4.3,
         "demanda_pct": 4.3,
-        "neutro_pct": 13,
-        "net_sentiment": 74,
+        "neutro_pct": 8.7,
+        "net_sentiment": 78.3,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Gestión y territorio": 2,
+          "Corrupción y transparencia": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124360,37 +124516,6 @@
         ]
       },
       {
-        "uid": "tiktok::7701524967594167558",
-        "brand": "Jacqueline Rojas",
-        "short": "Jacqueline Rojas",
-        "platform": "tiktok",
-        "date": "2026-10-27",
-        "permalink": "https://www.tiktok.com/@jaquerojassolano/video/7701524967594167558",
-        "caption": "¿Méritocracia o dedocracia para elegir los directores Regionales del SENA? 🏛️ Dirigirlo exige conocer la entidad y el territorio. Si los co",
-        "reported_comments": 125,
-        "comments_analyzed": 25,
-        "apoyo_pct": 16,
-        "critica_pct": 4,
-        "demanda_pct": 28,
-        "neutro_pct": 52,
-        "net_sentiment": 12,
-        "is_toxic_viral": false,
-        "sample_quotes": [
-          {
-            "sentiment": "critica",
-            "text": "Por eso fue lo que votaron, les gusta una rosca"
-          },
-          {
-            "sentiment": "demanda",
-            "text": "Jacqueline yo necesito comunicarme con usted"
-          },
-          {
-            "sentiment": "apoyo",
-            "text": "Gracias por alzar la voz... Ojalá no quiten los concursos de méritos en ningun establecimiento..."
-          }
-        ]
-      },
-      {
         "uid": "tiktok::7695409339862977813",
         "brand": "Pedro Lemus",
         "short": "Pedro Lemus",
@@ -124400,12 +124525,17 @@
         "caption": "Lo dije muy estilo Medusa. 🤣",
         "reported_comments": 51,
         "comments_analyzed": 35,
-        "apoyo_pct": 97.1,
+        "apoyo_pct": 77.1,
         "critica_pct": 2.9,
         "demanda_pct": 0,
-        "neutro_pct": 0,
-        "net_sentiment": 94.2,
+        "neutro_pct": 20,
+        "net_sentiment": 74.2,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Vías e infraestructura": 1,
+          "Empleo y economía": 5,
+          "Gestión y territorio": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "critica",
@@ -124414,6 +124544,42 @@
           {
             "sentiment": "apoyo",
             "text": "Qué bacanería! 🤩🌊 Playa Miramar es de esos espacios que dan gusto ver hechos realidad: más turismo, gastronomía y oportunidades para disfrutar de todo lo bonito que tiene nuestro"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7629712816852733202",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "tiktok",
+        "date": "2026-04-17",
+        "permalink": "https://www.tiktok.com/@pedrolemusn/video/7629712816852733202",
+        "caption": "¿Sabías que en el sur del Atlántico, sobre el río Magdalena, descansa un ferry cargado de historia… Yo veo este lugar cargado de potencial p",
+        "reported_comments": 64,
+        "comments_analyzed": 35,
+        "apoyo_pct": 2.9,
+        "critica_pct": 2.9,
+        "demanda_pct": 65.7,
+        "neutro_pct": 28.6,
+        "net_sentiment": 0,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Empleo y economía": 14,
+          "Gestión y territorio": 7,
+          "Vías e infraestructura": 3
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "critica",
+            "text": "siempre e dicho que el alcalde de Magangué no supo eso tenía que aser como especie de un museo"
+          },
+          {
+            "sentiment": "demanda",
+            "text": "Se puede Recuperar y hacerlo un Ferry De Turismo.b"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "una ruta de paz y caribe ! la paz se toma el caribe con la ruta de la felicidad !"
           }
         ]
       },
@@ -124427,13 +124593,19 @@
         "caption": "¡El talento de Zeider nos llegó al corazón! ❤️🪗 Lo conocí en fundaveorg le hice la promesa y hoy tuve la alegría de entregarle su propio ac",
         "reported_comments": 709,
         "comments_analyzed": 12,
-        "apoyo_pct": 0,
+        "apoyo_pct": 33.3,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 100,
-        "net_sentiment": 0,
+        "neutro_pct": 66.7,
+        "net_sentiment": 33.3,
         "is_toxic_viral": false,
-        "sample_quotes": []
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Este caballero, tiene un alma noble, si, y, el chamo, , un gran talento. Bonita, dupla. Bendiciones, para ambos."
+          }
+        ]
       },
       {
         "uid": "facebook::139184226549904_1678615503823023",
@@ -124445,16 +124617,19 @@
         "caption": "Domingo de vecinos, dominó y …",
         "reported_comments": 144,
         "comments_analyzed": 25,
-        "apoyo_pct": 24,
+        "apoyo_pct": 28,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 76,
-        "net_sentiment": 24,
+        "neutro_pct": 72,
+        "net_sentiment": 28,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Gestión y territorio": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "apoyo",
-            "text": "Excelente futuro gobernador Dios te siga bendiciendo grandemente por acá por San Felipe lo esperamos"
+            "text": "Domingo de vecinos, dominó, recorrer el Atlántico y darle gracias a Dios por todo porque se viene lo mejor para el departamento con Pedro Lemus 🇮🇩🙏🏻🙌🏻👷🏼‍♂️"
           }
         ]
       },
@@ -124468,13 +124643,19 @@
         "caption": "Hay etapas que terminan dejando mucho más que recuerdos: dejan aprendizajes, personas, propósito y nuevas formas de mirar el camino. Después",
         "reported_comments": 473,
         "comments_analyzed": 14,
-        "apoyo_pct": 0,
+        "apoyo_pct": 78.6,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 100,
-        "net_sentiment": 0,
+        "neutro_pct": 21.4,
+        "net_sentiment": 78.6,
         "is_toxic_viral": false,
-        "sample_quotes": []
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Estimada y admirada Jacky. En estos 13 años de labor en el SENA Regional Atlántico dejaste una huella imborrable de dedicación, entrega y amor por lo que haces. Vi tu video de desp"
+          }
+        ]
       },
       {
         "uid": "instagram::17912953272580050",
@@ -124486,13 +124667,19 @@
         "caption": "Según la más reciente encuesta de intención de voto para la Gobernación del Atlántico y el área metropolitana de Barranquilla publicada por ",
         "reported_comments": 11,
         "comments_analyzed": 6,
-        "apoyo_pct": 0,
+        "apoyo_pct": 100,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 100,
-        "net_sentiment": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
         "is_toxic_viral": false,
-        "sample_quotes": []
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Estamos con Ivan Vargas futuro gobernador del Atlántico."
+          }
+        ]
       },
       {
         "uid": "facebook::2085971974979562_1598378855430942",
@@ -124504,13 +124691,19 @@
         "caption": "Que Dios les conceda todos sus deseos y bendiga sus hogares. FELIZ NAVIDAD🎄🎁",
         "reported_comments": 345,
         "comments_analyzed": 25,
-        "apoyo_pct": 0,
+        "apoyo_pct": 8,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 100,
-        "net_sentiment": 0,
+        "neutro_pct": 92,
+        "net_sentiment": 8,
         "is_toxic_viral": false,
-        "sample_quotes": []
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Alfredito nuestro gobernador amigó. Cordial saludo. Feliz navidad 🎄."
+          }
+        ]
       },
       {
         "uid": "instagram::18377013145225531",
@@ -124522,13 +124715,19 @@
         "caption": "🥇130 años formando generaciones con excelencia, valores y compromiso. Hoy celebramos la historia y el legado del colegiobiffilasalle , una ",
         "reported_comments": 32,
         "comments_analyzed": 12,
-        "apoyo_pct": 0,
+        "apoyo_pct": 91.7,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 100,
-        "net_sentiment": 0,
+        "neutro_pct": 8.3,
+        "net_sentiment": 91.7,
         "is_toxic_viral": false,
-        "sample_quotes": []
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Felicidades !...T Altruismo es heredado genuino .tuviste un padre Maravilloso Jorgito te llevare siempre en mi Corazon ❤️"
+          }
+        ]
       },
       {
         "uid": "facebook::192916524094274_1024609003656089",
@@ -124546,6 +124745,7 @@
         "neutro_pct": 100,
         "net_sentiment": 0,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": []
       },
       {
@@ -124564,6 +124764,7 @@
         "neutro_pct": 0,
         "net_sentiment": 100,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
@@ -124587,6 +124788,7 @@
         "neutro_pct": 14.3,
         "net_sentiment": 85.7,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
@@ -124604,16 +124806,17 @@
         "caption": "Un día ayudamos a construir esta plaza. Hoy son ellos quienes le dan vida.❤️🙌🏽 ¡Qué bacano ver cómo los espacios que ayudamos a construir ",
         "reported_comments": 178,
         "comments_analyzed": 12,
-        "apoyo_pct": 100,
+        "apoyo_pct": 91.7,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 0,
-        "net_sentiment": 100,
+        "neutro_pct": 8.3,
+        "net_sentiment": 91.7,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
-            "text": "Espectacular siento que es una manera espectacular de a través del arte enseñar y por su puesto yo iría con mi madre y mis 2 hermanas"
+            "text": "Mi. Gobernador total. Apollo"
           }
         ]
       },
@@ -124633,6 +124836,9 @@
         "neutro_pct": 91.2,
         "net_sentiment": 5.9,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Salud y educación": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "demanda",
@@ -124654,12 +124860,13 @@
         "caption": "“Algunas personas pasan la vida buscando a su alma gemela. Yo tuve el privilegio de nacer junto a la mía. Feliz cumpleaños, manita.” maybeli",
         "reported_comments": 224,
         "comments_analyzed": 13,
-        "apoyo_pct": 84.6,
+        "apoyo_pct": 69.2,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 15.4,
-        "net_sentiment": 84.6,
+        "neutro_pct": 30.8,
+        "net_sentiment": 69.2,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
@@ -124677,16 +124884,17 @@
         "caption": "¡La energía de los jóvenes del Atlántico es imparable! ⚡️🔥 Así se viven nuestros encuentros: un espacio de diálogo abierto, ideas frescas …",
         "reported_comments": 10,
         "comments_analyzed": 7,
-        "apoyo_pct": 14.3,
+        "apoyo_pct": 100,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 85.7,
-        "net_sentiment": 14.3,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
-            "text": "Con Atlántico en el Corazón! 🫶🏽❤️‍🔥"
+            "text": "Ivan Vargas futuro gobernador del Atlántico indudablemente."
           }
         ]
       },
@@ -124700,12 +124908,13 @@
         "caption": "¡Familia del Atlántico! Los números confirman el respaldo de nuestra gente: ¡Iván Vargas ya alcanza el 15.5% en intención de voto! 💪🏽🇨\ud83c…",
         "reported_comments": 10,
         "comments_analyzed": 8,
-        "apoyo_pct": 87.5,
+        "apoyo_pct": 75,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 12.5,
-        "net_sentiment": 87.5,
+        "neutro_pct": 25,
+        "net_sentiment": 75,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
@@ -124729,6 +124938,7 @@
         "neutro_pct": 14.3,
         "net_sentiment": 85.7,
         "is_toxic_viral": false,
+        "demands_counts": {},
         "sample_quotes": [
           {
             "sentiment": "apoyo",
@@ -124746,16 +124956,315 @@
         "caption": "",
         "reported_comments": 76,
         "comments_analyzed": 35,
-        "apoyo_pct": 65.7,
+        "apoyo_pct": 91.4,
         "critica_pct": 0,
         "demanda_pct": 0,
-        "neutro_pct": 34.3,
-        "net_sentiment": 65.7,
+        "neutro_pct": 8.6,
+        "net_sentiment": 91.4,
         "is_toxic_viral": false,
+        "demands_counts": {
+          "Corrupción y transparencia": 1
+        },
         "sample_quotes": [
           {
             "sentiment": "apoyo",
-            "text": "Dios le bendiga"
+            "text": "Toño Segebre es un gran ser humano, un profesional íntegro, un gobernante cercano y un amigo de todos. Antes, durante y después de haber sido gobernador, nunca ha abandonado su voc"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::192916524094274_947858544664469",
+        "brand": "José Antonio Segebre",
+        "short": "J. A. Segebre",
+        "platform": "facebook",
+        "date": "2026-05-06",
+        "permalink": "https://www.facebook.com/reel/1539309741088887/",
+        "caption": "La democracia se fortalece cuando elegimos por convicción y no por presión. 🗳️🇨🇴 Hoy Colombia tiene más voces, más ideas y más opciones.…",
+        "reported_comments": 35,
+        "comments_analyzed": 26,
+        "apoyo_pct": 53.8,
+        "critica_pct": 0,
+        "demanda_pct": 3.8,
+        "neutro_pct": 42.3,
+        "net_sentiment": 53.8,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "Necesitamos un presidente como el tigre firme por la patria"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Vamos con Sergio Fajardo"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18001191572971962",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "instagram",
+        "date": "2026-07-10",
+        "permalink": "https://www.instagram.com/reel/Dans8BMR1vW/",
+        "caption": "¡Llegó la hora de los jóvenes valientes! Hemos creado un espacio para jóvenes que quieren seguir sumando herramientas para salir adelante. L",
+        "reported_comments": 142,
+        "comments_analyzed": 10,
+        "apoyo_pct": 90,
+        "critica_pct": 0,
+        "demanda_pct": 10,
+        "neutro_pct": 0,
+        "net_sentiment": 90,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Gestión y territorio": 1
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "buen día que sea campo de la cruz con 4800 razones"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Que gran logro 👏👏👏"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18457131220129663",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "instagram",
+        "date": "2026-06-16",
+        "permalink": "https://www.instagram.com/reel/DZpnM7rxWaQ/",
+        "caption": "Una visión fresca, una alternativa diferente; un liderazgo de menos escritorio y más territorio, un liderazgo de menos promesas y más gestió",
+        "reported_comments": 128,
+        "comments_analyzed": 11,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Mi Gober 😍😍"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::339644945901881_122208299888357034",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "facebook",
+        "date": "2026-03-01",
+        "permalink": "https://www.facebook.com/122242534418357034/posts/122208299888357034?substory_index=968526505522921",
+        "caption": "",
+        "reported_comments": 6,
+        "comments_analyzed": 6,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Infinitas bendiciones Futura gobernadora del Departamento del Atlántico"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7654373417159838997",
+        "brand": "Isabella Pulgar Mota",
+        "short": "Isabella Pulgar",
+        "platform": "tiktok",
+        "date": "2026-06-22",
+        "permalink": "https://www.tiktok.com/@isabellapulgar/video/7654373417159838997",
+        "caption": "En cada recorrido nos tiramos los prohibidos 🎶🎶🎶",
+        "reported_comments": 15,
+        "comments_analyzed": 12,
+        "apoyo_pct": 83.3,
+        "critica_pct": 0,
+        "demanda_pct": 8.3,
+        "neutro_pct": 8.3,
+        "net_sentiment": 83.3,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Empleo y economía": 1
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "estoy en su grupo pero me tienen sin nada estuve en salud pública solo un año y hay pegado con todo"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "vamos con todo mi futura gobernadora Pulgar te mereces ese título por trabajar por tu gente y ser tan linda ☺️"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18336081550275932",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "instagram",
+        "date": "2026-08-30",
+        "permalink": "https://www.instagram.com/reel/DcrnNrNqk2k/",
+        "caption": "De una calle llena de basuras, a una calle limpia y arborizada. 🌱 Vamos a cambiarle la cara a la calle 30, desde el colegio INEM, en Soleda",
+        "reported_comments": 137,
+        "comments_analyzed": 13,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Hay que seguir vigilando para que la gente críe conciencia necesitamos! Gente como usted Doctor pedro"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::139184226549904_1677754167242490",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "facebook",
+        "date": "2026-09-12",
+        "permalink": "https://www.facebook.com/726078449076738/posts/1677754167242490",
+        "caption": "La vía Manatí–Carreto se transforma también cuando cae la noche. 💡 Con la instalación de iluminación en este corredor, seguimos mejorando l",
+        "reported_comments": 138,
+        "comments_analyzed": 35,
+        "apoyo_pct": 97.1,
+        "critica_pct": 0,
+        "demanda_pct": 2.9,
+        "neutro_pct": 0,
+        "net_sentiment": 97.1,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Vías e infraestructura": 16,
+          "Seguridad y orden público": 2,
+          "Gestión y territorio": 4,
+          "Corrupción y transparencia": 1
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "Asi es que piense en las vías carreteables, terciarias y en los corregimientos de nuestro departamento para que a los campesinos y a sus hijos se les facilite su actividad diaria. "
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Recorrer los territorios de forma presencial es Dar soluciones a la problemática Pedro Lemus Experiencia y Conocimiento para que el Atlántico continúe Avanzando NO debemos Improvis"
+          }
+        ]
+      },
+      {
+        "uid": "facebook::139184226549904_1776279444056628",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "facebook",
+        "date": "2026-12-15",
+        "permalink": "https://www.facebook.com/726078449076738/posts/1776279444056628",
+        "caption": "¡Les debía las fotos del fin de semana! 🇮🇩 Ayer estuve en modo cumpleaños. 😂 Quiero aprovechar para darles las gracias por tantos mensaje",
+        "reported_comments": 117,
+        "comments_analyzed": 31,
+        "apoyo_pct": 100,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 0,
+        "net_sentiment": 100,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Bacanisimo dr Pedro lemus que nunca pierda esa humildad Dios lo continúe bendiciendolo"
+          }
+        ]
+      },
+      {
+        "uid": "tiktok::7686917171192106260",
+        "brand": "Pedro Lemus",
+        "short": "Pedro Lemus",
+        "platform": "tiktok",
+        "date": "2026-09-18",
+        "permalink": "https://www.tiktok.com/@pedrolemusn/video/7686917171192106260",
+        "caption": "Cuando uno quiere demostrar que también sabe, pero ellos llevan media vida jugando. 😂",
+        "reported_comments": 48,
+        "comments_analyzed": 35,
+        "apoyo_pct": 20,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 80,
+        "net_sentiment": 20,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "con el juego dificil pero pa' lante! 😁"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18128275105641517",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "instagram",
+        "date": "2026-07-31",
+        "permalink": "https://www.instagram.com/reel/Dbd8Mk7Msar/",
+        "caption": "¿Nos parecemos? 😍",
+        "reported_comments": 175,
+        "comments_analyzed": 14,
+        "apoyo_pct": 64.3,
+        "critica_pct": 0,
+        "demanda_pct": 0,
+        "neutro_pct": 35.7,
+        "net_sentiment": 64.3,
+        "is_toxic_viral": false,
+        "demands_counts": {},
+        "sample_quotes": [
+          {
+            "sentiment": "apoyo",
+            "text": "Sabes tu rompiste el estereotipo de directora acartonada, insensible, Eres un ser de luz que con tus acciones demuestras que eres un excelente lider"
+          }
+        ]
+      },
+      {
+        "uid": "instagram::18110063180522629",
+        "brand": "Jacqueline Rojas",
+        "short": "Jacqueline Rojas",
+        "platform": "instagram",
+        "date": "2026-10-27",
+        "permalink": "https://www.instagram.com/reel/DfBJ13WMDUm/",
+        "caption": "¿Méritocracia o dedocracia para elegir los directores Regionales del SENA? 🏛️ Dirigirlo exige conocer la entidad y el territorio. Si los co",
+        "reported_comments": 140,
+        "comments_analyzed": 14,
+        "apoyo_pct": 71.4,
+        "critica_pct": 0,
+        "demanda_pct": 21.4,
+        "neutro_pct": 7.1,
+        "net_sentiment": 71.4,
+        "is_toxic_viral": false,
+        "demands_counts": {
+          "Empleo y economía": 1,
+          "Corrupción y transparencia": 8
+        },
+        "sample_quotes": [
+          {
+            "sentiment": "demanda",
+            "text": "La meriticracia debe ejercerse en todos los ambitos en una institucion como el SENA, por ejemplo hay persona calificadas para ocupar cargos de instructor y no han opdido aplicar, n"
+          },
+          {
+            "sentiment": "apoyo",
+            "text": "Reflexiones como esta son muy importantes y deberían escucharse con más frecuencia, no solo de quienes ocupan altos cargos, sino de todos los profesionales, desde cualquier espacio"
           }
         ]
       }
