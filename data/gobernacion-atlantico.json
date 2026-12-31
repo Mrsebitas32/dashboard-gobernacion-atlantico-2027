@@ -123626,5 +123626,174 @@
         "recent_ads": []
       }
     ]
+  },
+  "sentinel_alerts": {
+    "version": "sentinel-1.0",
+    "generated_at": "2026-12-31T04:53:43.260Z",
+    "cutoff_date": "2026-12-26",
+    "alert_count": 10,
+    "critical_count": 5,
+    "high_count": 5,
+    "alerts": [
+      {
+        "id": "adwatch-nodisc-Isabella Pulgar Mota-2026-12-28-1",
+        "category": "adwatch",
+        "severity": "critical",
+        "badge": "AdWatch™ · Sin descargo",
+        "title": "Riesgo propio: 1 anuncio(s) de Isabella Pulgar sin descargo electoral",
+        "summary": "Monto reportado sin información de quién paga: $150.000 COP.",
+        "action": "Revisar de inmediato la autorización de anuncios políticos en Meta para evitar bloqueos o cuestionamientos.",
+        "date": "2026-12-28",
+        "brand": "Isabella Pulgar",
+        "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=political_and_issue_ads&country=CO&view_all_page_id=339644945901881&search_type=page",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      },
+      {
+        "id": "radar-risk-2026-10-08-Revista Semana-Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que busc",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Crisis propia",
+        "title": "Isabella Pulgar: Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que buscará ser gobernadora del Atlántico",
+        "summary": "Revista Semana · 2026-10-08 — La noticia la vincula directamente con la condena por corrupción de su padre.",
+        "action": "Preparar línea de respuesta y vocería preventiva antes de que escale a otros medios locales.",
+        "date": "2026-10-08",
+        "brand": "Isabella Pulgar",
+        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQR19QSTN0U1M0cW5kejBzZEc5Tm56cjJ6N2ZOUGpBTTFkaXRaS2drOVlMMWFQNXFyWEh5TU80ZXBZZXhWb0dpNHdrV1lNNTNYclN2Vk9Mam81RFlMQi04OWF6dHplb1RZWTZ4ZTliajVvQ19uYlhaTlZxbm4wY3BNZVBVc1JQY2NKWWV4NEFYcFVYMnIycTVqM2pqRzZrSE1JTUdSUGdNR0JpWWd1UnBFSEdQQllzNVNlSVRrVlB6WGFwUWlfb0tjZlFRTW93dVk3MlhoWUZmUXZLLXBabkJxZGROX0syNlZCQVpzZDh6VWxwV1EwWnfSAfsBQVVfeXFMTmtPdjFIOVJEUWxsUk5BaGw1UjNTMlk5a2FUNEE3SV95cks2dExBV3NpTFFDdElySEs4NEdFcS1LNUNxVGFHeGpVUC1TdlUtb1ZhRU1XdUZDa0g2VmFCTzVBY2VWWHJtYUJWOVh5eHVCejRrazZPeHFxYldkbm9QOFBJSWZKa2hJZWdFZWNfckxyRnFsR0tuRlVVR3BkU25Qc2dYTkRkQWRUOUI1ZFNGbi1EUld1UThiSVRyR2Y0dXhiVkZkWHlvNl9kUG82TEhhRjF3ZVpJcWRMMlBRMG9DNC1xV0Q2R0p4QW1SV0MzLUtKTm9hcWRXblhSWjg?oc=5",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "radar-risk-2026-10-07-impactonews.co-\"La apoyaré en este proyecto\": Eduardo Pulgar confirma que su hija, Isabella Pulgar",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Crisis propia",
+        "title": "Isabella Pulgar: \"La apoyaré en este proyecto\": Eduardo Pulgar confirma que su hija, Isabella Pulgar, aspirará a la Gobernación del Atlántico",
+        "summary": "impactonews.co · 2026-10-07 — La noticia la vincula directamente con el apoyo de su padre condenado.",
+        "action": "Preparar línea de respuesta y vocería preventiva antes de que escale a otros medios locales.",
+        "date": "2026-10-07",
+        "brand": "Isabella Pulgar",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOdUtITy1IU04tcGZfZFRSZHBpMk1MNkVfcHdzVFVua1BjZVJzQXgzR3VDanlGbmpyWkhJZk11eFJwMUhJMkpuT0VtMG14ZjNBLVAyMDhRSFNEZFNNaC1kX08xVWN6S1czQjY4QTFtZldKVUFMeS1vTVJtSzBDSlc5dkNQUDRWX3gxS182am80aktSNE4ybkhmOHFBbTlVU0NUUkhDeEZSNk9hbjZkUWlRY1pTRHBOYWRmaVJ3bDJpWXVhMFQ0cHptWHNhVmlCZFhFM0NpeU5wSElTSzA?oc=5",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "radar-risk-2026-10-07-Revista Semana-Condenado exsenador Pulgar confirma que su hija Isabella aspirará a la Gobernación ",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Crisis propia",
+        "title": "Isabella Pulgar: Condenado exsenador Pulgar confirma que su hija Isabella aspirará a la Gobernación del Atlántico",
+        "summary": "Revista Semana · 2026-10-07 — La noticia la vincula directamente con la condena por corrupción de su padre.",
+        "action": "Preparar línea de respuesta y vocería preventiva antes de que escale a otros medios locales.",
+        "date": "2026-10-07",
+        "brand": "Isabella Pulgar",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMHlFaFdVMmZmN2FBa2NjVVpPUHpOVXVCZ29DVzdCR01IenNBMWFjOFluYVNXQVJGMlUyN2JOUkNXM0FyQ2ZkcEpxQ0pGaWRocHN4Z0pxc1pSSEdyYjdCOWZaR1ljbUlmOTVkLTFNTWxCamNLa1hTRmtTWWZTdWsteGpvbGUtemJITFU4NmdCa2tzNm5rQ19TTDVlSEVGSjJ3bkxnQlExMG9xNXgyVUdJeDllSzc0cWtoX3Q1NG9ISzJXbTE0Z0tnZ0c5NU9SY1pyaGxVaGJOT1NMbkhqdHfSAeMBQVVfeXFMTXE5dk9vTHc1T0tZbzFWSGZaYnBabm5VamZUZUtWUEJScy1hNUVPaTJ4eGdaX3ZlaldtamdMdGxHTGYyQUUzRHRKSjV1N1g2TVNUMDhnRV9wMlI0cDhPa2FLVUVPYW1ma2tIZk02dnNGNDlYeGRpc1FGdmJTQldOT0RUaEFRZDdYdmt0Nmc0MmlERi0xZEZ6ZGpCeUJMTURETGJjM2tBek1jQmdOQldfNHZwT0VFT0VTRjZjeU9IcE51Sm14Z1NxMi1YeW5MQy1aOUdyU2RqT3RiclkteDktQmQ1dDA?oc=5",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "radar-risk-2026-10-07-Caracol Radio-Hija de Eduardo Pulgar confirmó candidatura a la Gobernación del Atlántico",
+        "category": "press",
+        "severity": "critical",
+        "badge": "Radar™ · Crisis propia",
+        "title": "Isabella Pulgar: Hija de Eduardo Pulgar confirmó candidatura a la Gobernación del Atlántico",
+        "summary": "Caracol Radio · 2026-10-07 — Confirma candidatura, pero la mención \"Hija de Eduardo Pulgar\" introduce una carga familiar controversial.",
+        "action": "Preparar línea de respuesta y vocería preventiva antes de que escale a otros medios locales.",
+        "date": "2026-10-07",
+        "brand": "Isabella Pulgar",
+        "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35a988fdec4823ae0e334fb01371df&url=https%3a%2f%2fcaracol.com.co%2f2026%2f10%2f08%2fhija-de-eduardo-pulgar-confirma-candidatura-a-la-gobernacion-del-atlantico%2f&c=17959731774231769776&mkt=es-xl",
+        "targetTab": "insights",
+        "chartCode": "I-07"
+      },
+      {
+        "id": "adwatch-leader-Isabella Pulgar Mota-2026-12-28-1991770",
+        "category": "adwatch",
+        "severity": "high",
+        "badge": "AdWatch™ · Pauta COP",
+        "title": "Isabella Pulgar lidera la pauta política declarada ($1,99 M COP)",
+        "summary": "17 anuncios declarados en Meta (90d, corte 2026-12-28).",
+        "action": "Mantener eficiencia en anuncios activos y verificar que ninguna pieza quede sin descargo electoral.",
+        "date": "2026-12-28",
+        "brand": "Isabella Pulgar",
+        "url": "https://www.facebook.com/ads/library/?active_status=all&ad_type=political_and_issue_ads&country=CO&view_all_page_id=339644945901881&search_type=page",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      },
+      {
+        "id": "adwatch-undecl-Jacqueline Rojas-2026-12-26-10",
+        "category": "adwatch",
+        "severity": "high",
+        "badge": "AdWatch™ · Auditoría",
+        "title": "Jacqueline Rojas: 10 señales atípicas con $0 pauta política declarada",
+        "summary": "No registra inversión política declarada en Meta (90d), pero Shield™ detectó 10 picos con firma atípica (también alertas en Pedro Lemus, Alfredo Varela).",
+        "action": "Revisar «Anuncios activos» de Jacqueline Rojas para detectar posibles Reels promocionados sin etiqueta electoral.",
+        "date": "2026-12-26",
+        "brand": "Jacqueline Rojas",
+        "url": "http://tiktok.com/@jaquerojassolano/video/7705861964840422663",
+        "targetTab": "insights",
+        "chartCode": "I-06"
+      },
+      {
+        "id": "shield-instagram::18227058733355970",
+        "category": "rival",
+        "severity": "high",
+        "badge": "Shield™ · Posible pauta atípica",
+        "title": "Pico de Jacqueline Rojas en instagram: 351 int. (6,4× su base)",
+        "summary": "2026-12-25 · 11 com. · 2 comp. · «Lo más bonito de la Navidad no cabe debajo del árbol: cabe en esta sala, en la bulla de todos hablando a la ve...»",
+        "action": "No entres en pánico: presenta firma de posible pauta. Audítalo en I-06 antes de reaccionar.",
+        "date": "2026-12-25",
+        "brand": "Jacqueline Rojas",
+        "url": "https://www.instagram.com/p/DhYBjXnJLCw/",
+        "targetTab": "insights",
+        "chartCode": "I-02"
+      },
+      {
+        "id": "shield-tiktok::7716542534125620500",
+        "category": "rival",
+        "severity": "high",
+        "badge": "Shield™ · Posible pauta atípica",
+        "title": "Pico de Pedro Lemus en tiktok: 1,6 mil int. (27,8× su base)",
+        "summary": "2026-12-07 · 13 com. · 44 comp. · «La noche de los faroles es una tradición que se construye con muchas manos y años de historia. 🏮🇮🇩 ¿Conocía...»",
+        "action": "No entres en pánico: presenta firma de posible pauta. Audítalo en I-06 antes de reaccionar.",
+        "date": "2026-12-07",
+        "brand": "Pedro Lemus",
+        "url": "http://tiktok.com/@pedrolemusn/video/7716542534125620500",
+        "targetTab": "insights",
+        "chartCode": "I-02"
+      },
+      {
+        "id": "shield-twitter::2126389245787136097",
+        "category": "rival",
+        "severity": "high",
+        "badge": "Shield™ · Pico de debate",
+        "title": "Pico de Pedro Lemus en twitter: 414 int. (34,5× su base)",
+        "summary": "2026-11-27 · 108 com. · 52 comp. · «Puerto Colombia no está pidiendo un favor. Está defendiendo lo que ya es suyo. Corredor Universitario, Villa C...»",
+        "action": "Analiza el gancho de esta pieza de Pedro Lemus y responde en las próximas 24 h con un Reel propio desde territorio.",
+        "date": "2026-11-27",
+        "brand": "Pedro Lemus",
+        "url": "https://www.twitter.com/PedroLemusN/status/2126389245787136097",
+        "targetTab": "insights",
+        "chartCode": "I-02"
+      }
+    ],
+    "weekly_brief": {
+      "client_rank": 3,
+      "client_share_pct": 13.9,
+      "leader_short": "Pedro Lemus",
+      "leader_share_pct": 56.4,
+      "top_ad_spender": {
+        "short": "Isabella Pulgar",
+        "spend_cop": 1991770,
+        "ads_count": 17
+      },
+      "press_total": 128,
+      "press_client_share": 36.7,
+      "plays": [
+        "Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable.",
+        "Auditar «Anuncios activos» de Jacqueline Rojas (10 señales Shield™ con $0 política declarada)."
+      ]
+    },
+    "voice_script_45s": "Hola Isabella, este es tu reporte rápido de PolitikAds al corte del 2026-12-26. En los últimos noventa días vas en el puesto número 3, con el 13,9 por ciento de la conversación, detrás de Pedro Lemus que lidera con el 56,4 por ciento. En pauta política de Meta lideras con 2,0 millones de pesos en 17 anuncios. En prensa regional tenemos 3 menciones de riesgo alto sobre tu nombre; vale la pena revisar vocería preventiva hoy. Mi jugada recomendada para mañana: Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable. Tienes el detalle y los enlaces listos en tu tablero de PolitikAds.",
+    "wa_message": "🚨 *POLITIKADS SENTINEL™ · GOBERNACIÓN DEL ATLÁNTICO*\n_Corte cerrado: 2026-12-26 · Ventana 90d (155,4 mil int.)_\n\n🎯 *Isabella Pulgar:* Puesto *#3* (13,9% de cuota, a 42,5 pp de Pedro Lemus).\n💰 *Pauta Meta (I-06):* Isabella Pulgar lidera con *$1,99 M COP* (17 anuncios).\n📰 *Prensa 360° (I-07):* 128 menciones · líder: *Isabella Pulgar* (36.7%) · ⚠️ 3 riesgo alto.\n\n🔔 *Top alertas activas (10):*\n   🔴 Riesgo propio: 1 anuncio(s) de Isabella Pulgar sin descargo electoral\n   🔴 Isabella Pulgar: Isabella Pulgar, hija del condenado por corrupción Eduardo Pulgar, anuncia que buscará ser gobernadora del Atlántico\n   🔴 Isabella Pulgar: \"La apoyaré en este proyecto\": Eduardo Pulgar confirma que su hija, Isabella Pulgar, aspirará a la Gobernación del Atlántico\n\n⚡ *Jugadas de la semana:*\n   1. Atender la cobertura crítica en prensa regional con vocería preventiva y evidencia verificable.\n   2. Auditar «Anuncios activos» de Jacqueline Rojas (10 señales Shield™ con $0 política declarada).\n\n🔗 Tablero en vivo: https://atlantico.politikads.com\n_PolitikAds · Inteligencia Electoral Digital_"
   }
 }
